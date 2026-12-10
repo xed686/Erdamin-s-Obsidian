@@ -6,8 +6,8 @@ tags: [网络安全, AI安全, Agent, DSH, Workflow, AI赋能安全]
 
 > [!info] 🧭 知识导航
 > 上级：[[MOC - 网络安全]] ｜ 首页：[[🏠 知识库首页]]
-> 上一篇：[[03_AI赋能网络安全-Skill蒸馏与编写规范]] ｜ 起点：[[00_MCP与Skill整理笔记]]
-> 🔗 相关：[[02_AI赋能网络安全-WorkflowAgent与模型选型]]（workflow 怎么选）· [[01_AI赋能网络安全-Agent工具横评]] · [[MOC - Hello-Agent]]
+> 上一篇：[[03_AI赋能网络安全-Skill蒸馏与编写规范]] ｜ 下一篇：[[AI时代的漏洞趋势-衰退兴起与押注方向]]
+> 🔗 相关：[[00_MCP与Skill整理笔记]] · [[01_AI赋能网络安全-Agent工具横评]] · [[02_AI赋能网络安全-WorkflowAgent与模型选型]] · [[03_AI赋能网络安全-Skill蒸馏与编写规范]] · [[MOC - Hello-Agent]]
 
 > 一句话总结:**DSH（DeepSeek Harness）把"workflow"做成了可安装的插件包——装上它，Agent 就带着一整套预设、工具、界面和状态库开始干活；不用它，你只有一段聊天框。** 本篇讲清楚三件事：插件装在哪、渗透模式怎么挑版本、破甲插件拆掉了什么、代价是什么。
 > 来源:你提供的《DSH Agent 打造 Workflow 工作流专业模式（插件版）》材料（含命令与仓库链接）。文中所有仓库状态、star 数、版本号、补丁表内容均为 **2026-12-09 实测**（GitHub API / npm registry / 本机 `~/.dsh`），与你材料不一致的地方已在正文直接标出。
@@ -134,11 +134,11 @@ dsh plugin --profile desktop add file:D:\V2027\6\_xylon_tarball\xylon-dsh-pentes
 
 ### 3.1 谱系：为什么有三个仓库
 
-| 世代 | 仓库 | 实测状态 | 定位 |
-|---|---|---|---|
-| 原版 | [howmp/dsh-pentest](https://github.com/howmp/dsh-pentest) | ★626，**2026-10-09 已归档（只读）**，包名 `@howmp/dsh-pentest`，MIT | "渗透测试模式"开源鼻祖：在授权范围内记录目标、探索线索、验证结果、资产与漏洞，Web 端给探索链路/漏洞/资产三视图 |
-| 适配版 | [xylon-y/dsh-pentest](https://github.com/xylon-y/dsh-pentest) | ★10，最后更新 2026-11-17，包名 `@xylon-y/dsh-pentest`，要求 **DSH ≥ 0.2.2-rc.1、Node ≥ 24.9** | fork 自原版，为 DSH `0.2.2-rc.1`/`rc.3` 的破坏性变更做适配；**你材料里装的就是这个** |
-| 重做版 | [SeaOf0/dsh-redteam-model](https://github.com/SeaOf0/dsh-redteam-model) | ★962，最后更新 2026-10-27 | 基于 `dsh web` 的**十个 redteam 模式**（README 列出 `redteam`/`pentest`/`code-audit`/`binary-analysis`/`attack-defense` 等），自包含、可离线，带 AttackAtlas 能力库 + 自定义方法论 |
+| 世代  | 仓库                                                                      | 实测状态                                                                              | 定位                                                                                                                                                  |
+| --- | ----------------------------------------------------------------------- | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 原版  | [howmp/dsh-pentest](https://github.com/howmp/dsh-pentest)               | ★626，**2026-10-09 已归档（只读）**，包名 `@howmp/dsh-pentest`，MIT                           | "渗透测试模式"开源鼻祖：在授权范围内记录目标、探索线索、验证结果、资产与漏洞，Web 端给探索链路/漏洞/资产三视图                                                                                         |
+| 适配版 | [xylon-y/dsh-pentest](https://github.com/xylon-y/dsh-pentest)           | ★10，最后更新 2026-11-17，包名 `@xylon-y/dsh-pentest`，要求 **DSH ≥ 0.2.2-rc.1、Node ≥ 24.9** | fork 自原版，为 DSH `0.2.2-rc.1`/`rc.3` 的破坏性变更做适配；**你材料里装的就是这个**                                                                                         |
+| 重做版 | [SeaOf0/dsh-redteam-model](https://github.com/SeaOf0/dsh-redteam-model) | ★962，最后更新 2026-10-27                                                              | 基于 `dsh web` 的**十个 redteam 模式**（README 列出 `redteam`/`pentest`/`code-audit`/`binary-analysis`/`attack-defense` 等），自包含、可离线，带 AttackAtlas 能力库 + 自定义方法论 |
 
 > [!warning] 🔎 核实结果：你的材料有一处版本风险，必须知道
 > - 材料说 xylon 适配版面向"新版本"，但它实际**只适配到 `0.2.2-rc.1` / `rc.3`**（README 原话），而你本机是 **0.2.2-rc.5**。

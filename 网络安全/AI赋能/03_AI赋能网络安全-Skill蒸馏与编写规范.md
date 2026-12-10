@@ -6,8 +6,8 @@ tags: [网络安全, AI安全, Agent, Skill编写, AI赋能安全]
 
 > [!info] 🧭 知识导航
 > 上级：[[MOC - 网络安全]] ｜ 首页：[[🏠 知识库首页]]
-> 上一篇：[[02_AI赋能网络安全-WorkflowAgent与模型选型]] ｜ 下一篇：[[AI时代的漏洞趋势-衰退兴起与押注方向]]
-> 🔗 相关：[[00_MCP与Skill整理笔记]] · [[01_AI赋能网络安全-Agent工具横评]] · [[02_AI赋能网络安全-WorkflowAgent与模型选型]] · [[AI时代的漏洞趋势-衰退兴起与押注方向]] · [[industrial-grade-skill-guide]] · [[claude-code-beginner-guide]] · [[MOC - Hello-Agent]]
+> 上一篇：[[02_AI赋能网络安全-WorkflowAgent与模型选型]] ｜ 下一篇：[[04_AI赋能网络安全-DSH插件化Workflow实战]]
+> 🔗 相关：[[00_MCP与Skill整理笔记]] · [[01_AI赋能网络安全-Agent工具横评]] · [[02_AI赋能网络安全-WorkflowAgent与模型选型]] · [[AI时代的漏洞趋势-衰退兴起与押注方向]] · [[industrial-grade-skill-guide]] · [[claude-code-beginner-guide]] · [[MOC - Hello-Agent]] · [[04_AI赋能网络安全-DSH插件化Workflow实战]]
 
 > 一句话总结:**Skill 不是"把资料摘一遍"，而是把一段"模型还不具备、又值得反复用"的判断沉淀成可加载、可审计、可复用的流程契约。** 本篇讲三件事：什么值得蒸馏、目录怎么分工、SKILL.md 怎么写才不返工。
 > 来源:你提供的 Skill 蒸馏/编写课程笔记（原文）。原文里的仓库与规范条目已联网核实（非大陆源：GitHub API、agentskills.io 官方规范），核实结果与原文有出入的地方已在文中直接标出。
