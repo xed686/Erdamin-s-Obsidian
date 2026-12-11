@@ -6,7 +6,8 @@ tags: [网络安全]
 
 > [!info] 🧭 知识导航
 > 所属：[[MOC - 网络安全]] ｜ 上级：[[🏠 知识库首页]] ｜ 首页：[[🏠 知识库首页]]
-> 下一篇：[[渗透测试英语词汇速记表]]
+> 下一篇：[[notes-auth-and-proxy-ip]]
+> 🔗 相关：[[notes-auth-and-proxy-ip]] · [[鉴权与身份验证技术全景笔记]]
 
 配套文件：`openapi.yaml`、`design.md`、`fake_backend.py`（本文第二部分用）。
 
