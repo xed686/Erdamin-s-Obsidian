@@ -1,5 +1,5 @@
 ---
-tags: [网络安全]
+tags: [网络安全, OpenAPI, Nginx, HTTPS]
 ---
 
 # 两件事的零基础做法：定稿 openapi.yaml、自己配一次 Nginx + HTTPS
@@ -7,7 +7,7 @@ tags: [网络安全]
 > [!info] 🧭 知识导航
 > 所属：[[MOC - 网络安全]] ｜ 上级：[[🏠 知识库首页]] ｜ 首页：[[🏠 知识库首页]]
 > 下一篇：[[notes-auth-and-proxy-ip]]
-> 🔗 相关：[[notes-auth-and-proxy-ip]] · [[鉴权与身份验证技术全景笔记]]
+> 🔗 相关：[[notes-auth-and-proxy-ip]] · [[鉴权与身份验证技术全景笔记]] · [[notes-symmetric-asymmetric]]
 
 配套文件：`openapi.yaml`、`design.md`、`fake_backend.py`（本文第二部分用）。
 
