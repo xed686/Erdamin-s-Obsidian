@@ -26,9 +26,13 @@ tags: [网络安全, MOC]
 - [[AI时代的漏洞趋势-衰退兴起与押注方向]]　`📁AI赋能`
 - [[guide-openapi-nginx]]
 - [[notes-auth-and-proxy-ip]]
+- [[fullstack-01-data-modeling]]　`📁有用的杂记`
 - [[guide-openapi-nginx]]　`📁有用的杂记`
+- [[learning-notes-web-architecture-and-security]]　`📁有用的杂记`
+- [[notes-attack-chain]]　`📁有用的杂记`
 - [[notes-auth-and-proxy-ip]]　`📁有用的杂记`
 - [[notes-jwt-signature]]　`📁有用的杂记`
+- [[notes-sql-injection]]　`📁有用的杂记`
 - [[notes-symmetric-asymmetric]]　`📁有用的杂记`
 - [[渗透测试英语词汇速记表]]
 
@@ -41,6 +45,8 @@ tags: [网络安全, MOC]
 **💉 SQL 注入专题**：[[00_SQL注入全数据库类型实战笔记]] → [[01_SQL注入实战进阶笔记_参数类型与数据传输格式]] → [[02_HTTP请求头注入面与增删改查注入思路笔记]] → [[03_SQL盲注报错原理笔记]] → [[04_MySQL高权限注入利用笔记]] → [[05_SQL注入-堆叠注入与二次注入]] → [[07_工具使用-SQLMap使用指南]] → [[SQLMap工作原理笔记]] → [[SQL注入点工具化利用全面工作流]] → [[MySQL入门笔记+SQL注入]] → [[01_Java数据库框架与SQL注入审计笔记]]
 
 **🔑 认证与鉴权专题**：[[02_身份验证机制笔记-Cookie_Session_Token]] → [[02_认证漏洞笔记]] → [[01_访问控制漏洞笔记]] → [[鉴权与身份验证技术全景笔记]] → [[notes-auth-and-proxy-ip]] → [[notes-jwt-signature]] → [[notes-symmetric-asymmetric]] → [[00_JavaEE_Servlet_Filter_Listener安全笔记]]
+
+**🎓 Web 架构与安全 7 关**：[[learning-notes-web-architecture-and-security]] → [[guide-openapi-nginx]] → [[notes-auth-and-proxy-ip]] → [[notes-jwt-signature]] → [[notes-symmetric-asymmetric]] → [[notes-sql-injection]] → [[notes-attack-chain]] → [[fullstack-01-data-modeling]]
 
 **💥 文件与命令执行专题**：[[04_文件上传漏洞笔记]] → [[00_文件上传漏洞-原理与绕过全集]] → [[01_文件包含漏洞-原理与利用全集]] → [[02_任意文件下载漏洞-原理与利用全集]] → [[06_PHP文件相关操作安全笔记]] → [[00_路径穿越漏洞详解]] → [[07_PHP代码执行与命令执行安全笔记]] → [[05_OS命令注入漏洞笔记V2]] → [[03_PHP弱类型比较漏洞笔记]]
 

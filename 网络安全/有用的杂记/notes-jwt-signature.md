@@ -6,7 +6,7 @@ tags: [网络安全, 密码学, JWT, 签名, 鉴权]
 
 > [!info] 🧭 知识导航
 > 上级：[[MOC - 网络安全]] ｜ 首页：[[🏠 知识库首页]]
-> 上一篇：[[notes-auth-and-proxy-ip]] ｜ 下一篇：[[notes-symmetric-asymmetric]]
+> 上一篇：[[notes-auth-and-proxy-ip]] ｜ 下一篇：[[notes-sql-injection]]
 > 🔗 相关：[[notes-auth-and-proxy-ip]] · [[notes-symmetric-asymmetric]] · [[02_身份验证机制笔记-Cookie_Session_Token]]
 
 前置内容：`notes-auth-and-proxy-ip.md` 第一部分（Session、Token、Cookie、Authorization 的区别）。

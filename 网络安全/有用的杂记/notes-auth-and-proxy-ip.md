@@ -6,8 +6,8 @@ tags: [网络安全, 鉴权, Session, Token, 代理]
 
 > [!info] 🧭 知识导航
 > 上级：[[MOC - 网络安全]] ｜ 首页：[[🏠 知识库首页]]
-> 上一篇：[[guide-openapi-nginx]] ｜ 下一篇：[[notes-jwt-signature]]
-> 🔗 相关：[[02_身份验证机制笔记-Cookie_Session_Token]] · [[鉴权与身份验证技术全景笔记]] · [[guide-openapi-nginx]] · [[notes-jwt-signature]] · [[notes-symmetric-asymmetric]]
+> 上一篇：[[notes-attack-chain]] ｜ 下一篇：[[notes-jwt-signature]]
+> 🔗 相关：[[02_身份验证机制笔记-Cookie_Session_Token]] · [[鉴权与身份验证技术全景笔记]] · [[guide-openapi-nginx]] · [[notes-jwt-signature]] · [[notes-symmetric-asymmetric]] · [[learning-notes-web-architecture-and-security]] · [[notes-attack-chain]]
 
 本篇回答你的四个问题。涉及的前置内容：
 
