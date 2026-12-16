@@ -7,7 +7,7 @@ tags: [网络安全, 密码学, 对称加密, 非对称加密, 签名]
 > [!info] 🧭 知识导航
 > 上级：[[MOC - 网络安全]] ｜ 首页：[[🏠 知识库首页]]
 > 上一篇：[[notes-sql-injection]]
-> 🔗 相关：[[notes-jwt-signature]] · [[guide-openapi-nginx]] · [[notes-auth-and-proxy-ip]]
+> 🔗 相关：[[notes-jwt-signature]] · [[guide-openapi-nginx]] · [[notes-auth-and-proxy-ip]] · [[SSH-从原理到渗透实战与日常开发]]
 
 前置内容：
 - `notes-jwt-signature.md`：JWT 验签（本篇会回头对照它）

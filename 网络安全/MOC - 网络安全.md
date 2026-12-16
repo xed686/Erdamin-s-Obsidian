@@ -26,6 +26,7 @@ tags: [网络安全, MOC]
 - [[AI时代的漏洞趋势-衰退兴起与押注方向]]　`📁AI赋能`
 - [[guide-openapi-nginx]]
 - [[notes-auth-and-proxy-ip]]
+- [[SSH-从原理到渗透实战与日常开发]]　`📁有用的杂记`
 - [[fullstack-01-data-modeling]]　`📁有用的杂记`
 - [[guide-openapi-nginx]]　`📁有用的杂记`
 - [[learning-notes-web-architecture-and-security]]　`📁有用的杂记`

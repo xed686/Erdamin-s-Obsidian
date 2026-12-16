@@ -7,7 +7,7 @@ tags: [网络安全, Web架构, 总复习, 学习路线]
 > [!info] 🧭 知识导航
 > 上级：[[MOC - 网络安全]] ｜ 首页：[[🏠 知识库首页]]
 > 上一篇：[[guide-openapi-nginx]] ｜ 下一篇：[[notes-attack-chain]]
-> 🔗 相关：[[notes-sql-injection]] · [[notes-attack-chain]] · [[notes-auth-and-proxy-ip]] · [[notes-jwt-signature]] · [[notes-symmetric-asymmetric]] · [[guide-openapi-nginx]] · [[fullstack-01-data-modeling]]
+> 🔗 相关：[[notes-sql-injection]] · [[notes-attack-chain]] · [[notes-auth-and-proxy-ip]] · [[notes-jwt-signature]] · [[notes-symmetric-asymmetric]] · [[guide-openapi-nginx]] · [[fullstack-01-data-modeling]] · [[SSH-从原理到渗透实战与日常开发]]
 
 > 来源：整个学习过程，包括前置讲解和苏格拉底式的 7 关问答。
 > 用法：这份是**总复习**，每节只留"一句话结论、要点、你被纠正过的地方、对渗透的意义"。想看完整推导，去看每节末尾指向的详细笔记。

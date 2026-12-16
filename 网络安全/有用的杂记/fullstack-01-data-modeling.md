@@ -6,7 +6,7 @@ tags: [网络安全, 全栈, 数据建模, 学习系列]
 
 > [!info] 🧭 知识导航
 > 上级：[[MOC - 网络安全]] ｜ 首页：[[🏠 知识库首页]]
-> 下一篇：[[guide-openapi-nginx]]
+> 上一篇：[[SSH-从原理到渗透实战与日常开发]] ｜ 下一篇：[[guide-openapi-nginx]]
 > 🔗 相关：[[notes-sql-injection]] · [[learning-notes-web-architecture-and-security]]
 
 前置内容：`design.md` 里的数据库表设计；第 6 关的 SQL 基础（`notes-sql-injection.md`）。
