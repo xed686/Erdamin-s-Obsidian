@@ -163,21 +163,87 @@ Stack trace:
 > [!note] 🔎 补充（非原笔记内容，我已逐条实测核实）
 > 这一节回答你问的核心问题：**不是看到 `unserialize()` 就立刻想到 `Exception`，而是要看"反序列化结果在后面被怎么用"**。`Exception` 的利用前提是：**这个值后面被当成字符串用了**（不管是直接输出、拼接、还是隐式类型转换），因为只有"当字符串用"才会触发 `__toString`。
 
-**✅ 符合条件的目标代码长这样**（随便哪一种都行，我都实测过）：
+**✅ 符合条件的目标代码长这样**——同样给几个带真实业务背景的场景：
 
 ```php
 <?php
-// 目标代码片段（你拿到的、可能来自代码审计/源码泄露的真实业务代码）
-$pref = unserialize($_COOKIE['pref']);     // 反序列化点
+// ------------------------------------------------------------
+// 场景①：用户偏好/个性化设置展示页面
+// 业务背景：用户的页面布局偏好存在数据库，每次访问个人中心时取出来显示
+// ------------------------------------------------------------
+class ProfileController {
+    public function showPreferences($userId) {
+        $row = $this->db->query(
+            "SELECT pref_blob FROM user_prefs WHERE user_id = ?", [$userId]
+        )->fetch();
 
-// 下面任何一种写法，都会让 __toString 被触发：
+        $pref = unserialize($row['pref_blob']);   // 反序列化点
+
+        echo "<div class='welcome-banner'>欢迎回来，您的偏好设置：" . $pref . "</div>";
+        // <- 识别信号：字符串拼接，会触发 __toString
+    }
+}
+
+// ------------------------------------------------------------
+// 场景②：操作审计日志记录
+// 业务背景：用户的每次关键操作会被封装成一个"操作对象"，
+//          从消息队列取出后写进审计日志，方便事后排查
+// ------------------------------------------------------------
+class AuditLogger {
+    public function logUserAction($actionBlob) {
+        // 反序列化点：actionBlob 来自消息队列，如果队列本身暴露、没鉴权，攻击者能直接塞数据
+        $action = unserialize($actionBlob);
+
+        $this->writeLog("用户执行了操作: " . $action . "\n");
+        // <- 识别信号：同样是字符串拼接
+    }
+}
+
+// ------------------------------------------------------------
+// 场景③：短信/邮件通知内容拼装
+// 业务背景：根据模板数据对象，拼出要发给用户的通知文案
+// ------------------------------------------------------------
+class NotificationService {
+    public function sendTemplatedSms($userId, $templateDataBlob) {
+        $templateData = unserialize($templateDataBlob);   // 反序列化点
+
+        $body = sprintf("尊敬的用户，您的订单状态：%s", $templateData);
+        // <- 识别信号：sprintf 的 %s 占位符，会把参数当字符串用，触发 __toString
+        $this->smsGateway->send($userId, $body);
+    }
+}
+
+// ------------------------------------------------------------
+// 场景④：缓存版本号校验
+// 业务背景：每次读缓存前，先比较缓存里记录的版本号和当前版本是否一致
+// ------------------------------------------------------------
+class CacheValidator {
+    public function isStillValid($cachedBlob, $currentVersion) {
+        $cachedVersion = unserialize($cachedBlob);   // 反序列化点
+
+        if ($cachedVersion == $currentVersion) {
+            // <- 识别信号：和字符串做 == 宽松比较，同样会触发 __toString
+            return true;
+        }
+        return false;
+    }
+}
+```
+
+**4 个场景的共同点**：`echo`、字符串拼接 `.`、`sprintf` 的 `%s`、宽松比较 `==`——这些写法看起来风格各不相同，但本质都是"把这个变量当字符串用"，背后都会触发 `__toString`。
+
+**换成最简写法，核心模式就是**（我逐条实测过以下写法都会触发 `__toString`）：
+
+```php
+<?php
+$pref = unserialize($rawData);
 echo $pref;                                // 写法①：直接输出
-echo "您的偏好：" . $pref;                  // 写法②：字符串拼接
-echo "您的偏好：{$pref}";                   // 写法③：字符串插值
+echo "前缀" . $pref;                        // 写法②：字符串拼接
+echo "前缀{$pref}";                         // 写法③：字符串插值
 $x = (string)$pref;                        // 写法④：强制类型转换
-$msg = sprintf("偏好：%s", $pref);          // 写法⑤：sprintf 的 %s 占位符
-$len = strlen($pref);                      // 写法⑥：传给任何"要求字符串参数"的函数
-if ($pref == "admin") { /* ... */ }        // 写法⑦：和字符串做 == 宽松比较
+$msg = sprintf("%s", $pref);                // 写法⑤：sprintf 的 %s 占位符
+$len = strlen($pref);                       // 写法⑥：传给任何"要求字符串参数"的函数
+if ($pref == "something") { /* ... */ }     // 写法⑦：和字符串做 == 宽松比较
 ```
 
 **我逐条实测验证了以上 7 种写法全部会触发 `__toString`**（环境：PHP 8.3.6），每一种我都单独跑过，输出都能看到 `__toString 被触发了` 这行标记。
@@ -631,12 +697,57 @@ PHP Warning:  SimpleXMLElement::__construct(): I/O warning : failed to load exte
 > [!note] 🔎 补充（非原笔记内容）
 > 这一类和前两类**判断逻辑不一样**，需要单独说明：`Exception` 要求"后面被当字符串用"，`SoapClient` 要求"后面被调用了方法"，但 `SimpleXMLElement` 这类**依赖对象内部重建逻辑**的原生类，理论上**只要代码走到了 `unserialize()` 这一行，不需要后面再对这个变量做任何操作**，重建过程本身（相当于重新跑一遍构造函数）就已经会触发网络请求。
 
-**这意味着**：
+**这意味着**，即使是下面这几种"看起来人畜无害、根本没对返回值做什么"的目标代码，理论上也可能已经构成攻击面：
 
 ```php
 <?php
-unserialize($_GET['x']);   // 哪怕只有这一行、返回值都没赋值给任何变量，理论上也可能已经构成攻击面
+// ------------------------------------------------------------
+// 场景①：缓存预热
+// 业务背景：系统启动时，把一批常用配置缓存文件提前加载进内存，减少首次请求的延迟
+// ------------------------------------------------------------
+class ConfigWarmer {
+    public function warmupFromCache($cacheFilePath) {
+        $raw = file_get_contents($cacheFilePath);
+
+        unserialize($raw);
+        // <- 识别信号：这一行返回值都没接，纯粹"预热"用途，
+        //    但理论上只要走到这一行，对象重建就可能已经发生
+    }
+}
+
+// ------------------------------------------------------------
+// 场景②：自定义 Session 处理器
+// 业务背景：框架允许自定义 session 的读取方式，很多项目会把 session 存在 Redis
+// ------------------------------------------------------------
+class RedisSessionHandler implements SessionHandlerInterface {
+    public function read($sessionId) {
+        $raw = $this->redis->get("sess:$sessionId");
+
+        $data = unserialize($raw);
+        // <- 识别信号：这里返回值虽然被赋了值、后面也 return 了出去，
+        //    但函数本身没有对 $data 做任何"字符串使用"或"方法调用"，
+        //    如果攻击面成立，光靠这一行就可能已经触发
+        return $data;
+    }
+}
+
+// ------------------------------------------------------------
+// 场景③：请求元数据调试日志
+// 业务背景：网关在处理请求前，会先检查某个自定义请求头是否是合法的序列化格式，
+//          仅用于记录调试信息，并不会真的使用解析出来的内容
+// ------------------------------------------------------------
+class RequestInspector {
+    public function debugIncomingPayload($headerValue) {
+        $decoded = base64_decode($headerValue);
+
+        @unserialize($decoded);
+        // <- 识别信号：加了 @ 抑制报错，返回值直接丢弃，
+        //    看起来像是"顺手检查一下格式"，但这一行本身就是反序列化点
+    }
+}
 ```
+
+**这 3 个场景和前两类技术（`Exception`/`SoapClient`）要求的目标代码最大的区别**：前两类你必须在反序列化点**后面**找到"字符串使用"或"方法调用"的痕迹才能判断能不能用；而 `SimpleXMLElement` 这类依赖内部重建机制的原生类，**你甚至不需要往下找**，只要确认这一行 `unserialize()` 本身能被攻击者的数据触达，理论上就值得一试——这也是为什么代码审计时，碰到任何一处 `unserialize(用户可控数据)`，都不该因为"后面好像没干什么"就轻易放过。
 
 **诚实说明我的实测局限**：我已经实测确认了"直接 `new SimpleXMLElement(url)` 会真的发起网络请求"（见 5.2 节），但**没能验证"真正通过 `unserialize()` 重建"这条路径是否触发相同效果**——因为第 5.2 节已经证明 `serialize()` 这条生成 payload 的路直接走不通，我没有可用的手写字符串去跑这个验证。**这条"只要反序列化点存在就够了，不需要任何后续动作"的判断，我是基于 SimpleXMLElement 这类内部类的通用重建机制推测的，还没有在我的实测环境里亲眼证实，标记为待核实**（见第 10 节）。真实场景里遇到这类原生类，建议优先用公开验证过的 `phpggc` 工具生成的 payload 去测，而不是完全依赖这条推测自己判断。
 
