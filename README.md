@@ -1,17 +1,18 @@
 # 🛡️ 网安学习笔记库
 
-![笔记数](https://img.shields.io/badge/notes-73-blue?style=flat-square)
-![分类](https://img.shields.io/badge/categories-17-orange?style=flat-square)
-![体积](https://img.shields.io/badge/size-765%20KB-brightgreen?style=flat-square)
+![笔记数](https://img.shields.io/badge/notes-136-blue?style=flat-square)
+![分类](https://img.shields.io/badge/categories-26-orange?style=flat-square)
+![体积](https://img.shields.io/badge/size-2165.4%20KB-brightgreen?style=flat-square)
 ![状态](https://img.shields.io/badge/持续学习更新中-success?style=flat-square&logo=github&logoColor=white)
 
 > 🔄 **持续学习更新中** —— 这个笔记库会随学习进度不断补新文件，分类也会跟着长。
 > 建议 Watch 一下仓库，有新笔记第一时间知道；发现错误也欢迎提 Issue。
 
-一份从零开始、以**渗透测试与漏洞挖掘**为目标的自学笔记库。73 篇 Markdown，765 KB，
-按「Linux 基础 → 前后端开发 → Web 攻防 → 代码审计 → 信息收集」的顺序串成一条完整学习路线。
+一份从零开始、以**渗透测试与漏洞挖掘**为目标的自学笔记库。136 篇 Markdown（约 2.1 MB），
+按「Linux 基础 → 前后端开发 → Web 攻防 → 代码审计 → 信息收集」的顺序串成一条完整学习路线，
+并延伸出认证与跨域进阶、反序列化/AI 赋能等专题。
 
-> 这些笔记不是教程的复制粘贴，而是"学的时候真正卡住的地方"的记录——每个知识点都写清了
+> 这些笔记不是教程的复制粘贴，而是“学的时候真正卡住的地方”的记录——每个知识点都写清了
 > **它是什么、为什么会有、实操怎么做、做完得到什么**。
 
 ---
@@ -19,7 +20,7 @@
 ## ✨ 这个库有什么不一样
 
 **1. 先学开发，再学攻防。**
-想看懂别人的漏洞，得先看懂别人的代码。所以这里有整整 24 篇 JavaEE / JS / PHP 开发笔记——
+想看懂别人的漏洞，得先看懂别人的代码。所以这里有整整 23 篇 JavaEE / JS / PHP 开发笔记——
 学它们不是为了写业务代码，而是为了明白**漏洞是在代码的哪一环长出来的**。
 
 **2. 主干是完整的一条线，不是零散知识点。**
@@ -28,17 +29,18 @@
 Linux 基础 → 读懂 Web 前后端代码 → Web 攻防实战 → 代码审计 → 信息收集打点
 ```
 
-**3. 有 MOC 索引笔记，不会迷路。**
-每个分类下都有一份 `MOC - XXX.md`（Map of Content），是 Obsidian 的目录型笔记，
-从总纲一路点下去就能到达任意一篇，不需要自己记路径。
+**3. 有 MOC 索引笔记与双向双链，不会迷路。**
+每个分类下都有一份 `MOC - XXX.md`（Map of Content），全库共 16 个枢纽页，
+相关笔记之间按主题簇双向互链，用 Obsidian Graph View 能直接看到「大圈套小圈」的知识图谱。
 
-**4. 工具笔记带"工作流"，不是参数罗列。**
+**4. 工具笔记带“工作流”，不是参数罗列。**
 nuclei / ffuf / subfinder / httpx / naabu / MobSF 这些工具，除了用法还整理了**怎么串起来用**，
 例如「web 资产收集到漏洞验证」的完整链路。
 
-**5. 有配套的实战资料。**
+**5. 有配套的实战资料与专题进阶。**
 PortSwigger Web Security Academy 全漏洞类型笔记（路径穿越、访问控制、认证、SSRF、文件上传、OS 命令注入）、
-SRC 漏洞挖掘经验、以及一份渗透测试英语词汇速记表（看英文文档和工具的救星）。
+XSS / SQL 注入 / 反序列化 / 文件相关漏洞完整系列、「最近发展区」认证进阶五篇、AI 赋能与安全趋势，
+以及一份渗透测试英语词汇速记表（看英文文档和工具的救星）。
 
 ---
 
@@ -63,12 +65,14 @@ git clone https://github.com/xed686/Erdamin-s-Obsidian.git
 | 阶段 | 看什么 | 篇数 | 目的 |
 | --- | --- | --- | --- |
 | 第 1 步 | 先看总纲 | 2 篇 | `MOC - 网络安全.md` 是整个库的地图，先扫一眼 |
-| 第 2 步 | Linux 基础 | 4 篇 | 环境、命令、目录结构，做完这步才算能动手 |
+| 第 2 步 | Linux 基础 | 8 篇 | 从内核、目录树、路径到看文件，做完这步才算能动手 |
 | 第 3 步 | PHP 开发 | 9 篇 | PHP 是代码审计入门最好的靶子，坑都很典型 |
-| 第 4 步 | SQL 注入实战 | 9 篇 | 第一个"能真正打下来"的漏洞 |
-| 第 5 步 | PortSwigger 漏洞学习 | 8 篇 | 把主流 Web 漏洞类型系统过一遍 |
-| 第 6 步 | JS / JavaEE 开发 | 15 篇 | 回过头补开发底子，从"会用工具"到"能读代码" |
+| 第 4 步 | SQL 注入实战 | 11 篇 | 第一个“能真正打下来”的漏洞 |
+| 第 5 步 | PortSwigger 漏洞学习 | 10 篇 | 把主流 Web 漏洞类型系统过一遍 |
+| 第 6 步 | JS / JavaEE 开发 | 14 篇 | 回过头补开发底子，从“会用工具”到“能读代码” |
 | 第 7 步 | 信息收集 | 21 篇 | 从单点漏洞走向完整的项目思路 |
+| 第 8 步 | 最近发展区 | 5 篇 | OAuth / Cookie / CORS / 密码重置 / CSRF token，把认证这条线吃透 |
+| 第 9 步 | 反序列化专题 | 8 篇 | PHP 魔术方法 → 原生类 → 字符逃逸 → Phar → 跨语言对比 |
 | 随时查 | 渗透测试英语词汇速记表 | 1 篇 | 看不懂英文文档和工具输出时翻它 |
 
 > 如果你已经有开发底子，可以跳过第 3、6 步，直接从 PortSwigger 系列入手。
@@ -84,24 +88,30 @@ git clone https://github.com/xed686/Erdamin-s-Obsidian.git
 
 | 笔记 | 大小 |
 | --- | ---: |
-| [MOC - 网络安全](网络安全/MOC%20-%20网络安全.md) | 2.2 KB |
-| [渗透测试英语词汇速记表](网络安全/渗透测试英语词汇速记表.md) | 25.5 KB |
+| [MOC - 网络安全](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/MOC%20-%20%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8.md) | 5.9 KB |
+| [guide-openapi-nginx](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/guide-openapi-nginx.md) | 18.5 KB |
+| [notes-auth-and-proxy-ip](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/notes-auth-and-proxy-ip.md) | 16.1 KB |
+| [渗透测试英语词汇速记表](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95%E8%8B%B1%E8%AF%AD%E8%AF%8D%E6%B1%87%E9%80%9F%E8%AE%B0%E8%A1%A8.md) | 26.1 KB |
 
-*本类共 2 篇，合计 27.7 KB*
+*本类共 4 篇，合计 66.5 KB*
 
-### 📂 Linux 基础
+### 📂 🐧 Linux 基础
 
-> 渗透测试的起点：先把环境、命令和目录结构摸熟。
+> 渗透测试的起点：从内核与目录树到路径、看文件，再到 Kali 下的命令与渗透视角。
 
 
 | 笔记 | 大小 |
 | --- | ---: |
-| [Linux基础学习笔记](网络安全/Linux基础学习/Linux基础学习笔记.md) | 31.9 KB |
-| [Linux目录结构与渗透测试笔记](网络安全/Linux基础学习/Linux目录结构与渗透测试笔记.md) | 21.3 KB |
-| [MOC - Linux基础学习](网络安全/Linux基础学习/MOC%20-%20Linux基础学习.md) | 0.4 KB |
-| [常见文件后缀说明](网络安全/Linux基础学习/常见文件后缀说明.md) | 4.3 KB |
+| [Day01-Linux到底是什么](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/Linux%E5%9F%BA%E7%A1%80%E5%AD%A6%E4%B9%A0/Day01-Linux%E5%88%B0%E5%BA%95%E6%98%AF%E4%BB%80%E4%B9%88.md) | 4.6 KB |
+| [Day02-一切皆文件和目录树](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/Linux%E5%9F%BA%E7%A1%80%E5%AD%A6%E4%B9%A0/Day02-%E4%B8%80%E5%88%87%E7%9A%86%E6%96%87%E4%BB%B6%E5%92%8C%E7%9B%AE%E5%BD%95%E6%A0%91.md) | 5.1 KB |
+| [Day03-路径](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/Linux%E5%9F%BA%E7%A1%80%E5%AD%A6%E4%B9%A0/Day03-%E8%B7%AF%E5%BE%84.md) | 8.5 KB |
+| [Day04-看文件](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/Linux%E5%9F%BA%E7%A1%80%E5%AD%A6%E4%B9%A0/Day04-%E7%9C%8B%E6%96%87%E4%BB%B6.md) | 11.8 KB |
+| [Linux基础学习笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/Linux%E5%9F%BA%E7%A1%80%E5%AD%A6%E4%B9%A0/Linux%E5%9F%BA%E7%A1%80%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0.md) | 31.3 KB |
+| [Linux目录结构与渗透测试笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/Linux%E5%9F%BA%E7%A1%80%E5%AD%A6%E4%B9%A0/Linux%E7%9B%AE%E5%BD%95%E7%BB%93%E6%9E%84%E4%B8%8E%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95%E7%AC%94%E8%AE%B0.md) | 21.1 KB |
+| [MOC - Linux基础学习](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/Linux%E5%9F%BA%E7%A1%80%E5%AD%A6%E4%B9%A0/MOC%20-%20Linux%E5%9F%BA%E7%A1%80%E5%AD%A6%E4%B9%A0.md) | 0.8 KB |
+| [常见文件后缀说明](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/Linux%E5%9F%BA%E7%A1%80%E5%AD%A6%E4%B9%A0/%E5%B8%B8%E8%A7%81%E6%96%87%E4%BB%B6%E5%90%8E%E7%BC%80%E8%AF%B4%E6%98%8E.md) | 4.2 KB |
 
-*本类共 4 篇，合计 58.0 KB*
+*本类共 8 篇，合计 87.4 KB*
 
 ### 📂 WEB 开发 / 总纲
 
@@ -110,9 +120,10 @@ git clone https://github.com/xed686/Erdamin-s-Obsidian.git
 
 | 笔记 | 大小 |
 | --- | ---: |
-| [MOC - WEB开发](网络安全/WEB开发/MOC%20-%20WEB开发.md) | 1.4 KB |
+| [MOC - WEB开发](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/MOC%20-%20WEB%E5%BC%80%E5%8F%91.md) | 1.7 KB |
+| [浏览器工作原理与DOM表单基础](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/%E6%B5%8F%E8%A7%88%E5%99%A8%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86%E4%B8%8EDOM%E8%A1%A8%E5%8D%95%E5%9F%BA%E7%A1%80.md) | 20.5 KB |
 
-*本类共 1 篇，合计 1.4 KB*
+*本类共 2 篇，合计 22.3 KB*
 
 ### 📂 WEB 开发 / JAVAEE
 
@@ -121,13 +132,13 @@ git clone https://github.com/xed686/Erdamin-s-Obsidian.git
 
 | 笔记 | 大小 |
 | --- | ---: |
-| [JavaEE_Servlet_Filter_Listener安全笔记](网络安全/WEB开发/JAVAEE开发/00%20JavaEE_Servlet_Filter_Listener安全笔记.md) | 17.1 KB |
-| [Java数据库框架与SQL注入审计笔记](网络安全/WEB开发/JAVAEE开发/01%20Java数据库框架与SQL注入审计笔记.md) | 11.0 KB |
-| [Java_JavaEE全景速成笔记](网络安全/WEB开发/JAVAEE开发/Java_JavaEE全景速成笔记.md) | 17.5 KB |
-| [Java看懂代码入门笔记](网络安全/WEB开发/JAVAEE开发/Java看懂代码入门笔记.md) | 40.2 KB |
-| [MOC - JAVAEE开发](网络安全/WEB开发/JAVAEE开发/MOC%20-%20JAVAEE开发.md) | 0.5 KB |
+| [00_JavaEE_Servlet_Filter_Listener安全笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/JAVAEE%E5%BC%80%E5%8F%91/00_JavaEE_Servlet_Filter_Listener%E5%AE%89%E5%85%A8%E7%AC%94%E8%AE%B0.md) | 16.8 KB |
+| [01_Java数据库框架与SQL注入审计笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/JAVAEE%E5%BC%80%E5%8F%91/01_Java%E6%95%B0%E6%8D%AE%E5%BA%93%E6%A1%86%E6%9E%B6%E4%B8%8ESQL%E6%B3%A8%E5%85%A5%E5%AE%A1%E8%AE%A1%E7%AC%94%E8%AE%B0.md) | 10.8 KB |
+| [Java_JavaEE全景速成笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/JAVAEE%E5%BC%80%E5%8F%91/Java_JavaEE%E5%85%A8%E6%99%AF%E9%80%9F%E6%88%90%E7%AC%94%E8%AE%B0.md) | 17.3 KB |
+| [Java看懂代码入门笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/JAVAEE%E5%BC%80%E5%8F%91/Java%E7%9C%8B%E6%87%82%E4%BB%A3%E7%A0%81%E5%85%A5%E9%97%A8%E7%AC%94%E8%AE%B0.md) | 39.1 KB |
+| [MOC - JAVAEE开发](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/JAVAEE%E5%BC%80%E5%8F%91/MOC%20-%20JAVAEE%E5%BC%80%E5%8F%91.md) | 0.5 KB |
 
-*本类共 5 篇，合计 86.2 KB*
+*本类共 5 篇，合计 84.4 KB*
 
 ### 📂 WEB 开发 / JS
 
@@ -136,17 +147,17 @@ git clone https://github.com/xed686/Erdamin-s-Obsidian.git
 
 | 笔记 | 大小 |
 | --- | ---: |
-| [JavaScript安全分析与Ajax技术笔记](网络安全/WEB开发/JS开发/00%20JavaScript安全分析与Ajax技术笔记.md) | 9.0 KB |
-| [DOM与BOM及基于DOM的漏洞笔记](网络安全/WEB开发/JS开发/01%20DOM与BOM及基于DOM的漏洞笔记.md) | 5.3 KB |
-| [前端加密与代码混淆笔记](网络安全/WEB开发/JS开发/02%20前端加密与代码混淆笔记.md) | 7.4 KB |
-| [NodeJS环境搭建与安全笔记](网络安全/WEB开发/JS开发/03%20NodeJS环境搭建与安全笔记.md) | 10.0 KB |
-| [Webpack技术与源码泄露笔记](网络安全/WEB开发/JS开发/04%20Webpack技术与源码泄露笔记.md) | 11.3 KB |
-| [Vue开发环境搭建与安全笔记](网络安全/WEB开发/JS开发/05%20Vue开发环境搭建与安全笔记.md) | 9.5 KB |
-| [微信小程序架构与安全笔记](网络安全/WEB开发/JS开发/06%20微信小程序架构与安全笔记.md) | 7.1 KB |
-| [JavaScript零基础安全向学习手册](网络安全/WEB开发/JS开发/JavaScript零基础安全向学习手册.md) | 56.2 KB |
-| [MOC - JS开发](网络安全/WEB开发/JS开发/MOC%20-%20JS开发.md) | 0.7 KB |
+| [00_JavaScript安全分析与Ajax技术笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/JS%E5%BC%80%E5%8F%91/00_JavaScript%E5%AE%89%E5%85%A8%E5%88%86%E6%9E%90%E4%B8%8EAjax%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0.md) | 9.0 KB |
+| [01_DOM与BOM及基于DOM的漏洞笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/JS%E5%BC%80%E5%8F%91/01_DOM%E4%B8%8EBOM%E5%8F%8A%E5%9F%BA%E4%BA%8EDOM%E7%9A%84%E6%BC%8F%E6%B4%9E%E7%AC%94%E8%AE%B0.md) | 5.4 KB |
+| [02_前端加密与代码混淆笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/JS%E5%BC%80%E5%8F%91/02_%E5%89%8D%E7%AB%AF%E5%8A%A0%E5%AF%86%E4%B8%8E%E4%BB%A3%E7%A0%81%E6%B7%B7%E6%B7%86%E7%AC%94%E8%AE%B0.md) | 7.2 KB |
+| [03_NodeJS环境搭建与安全笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/JS%E5%BC%80%E5%8F%91/03_NodeJS%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA%E4%B8%8E%E5%AE%89%E5%85%A8%E7%AC%94%E8%AE%B0.md) | 9.9 KB |
+| [04_Webpack技术与源码泄露笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/JS%E5%BC%80%E5%8F%91/04_Webpack%E6%8A%80%E6%9C%AF%E4%B8%8E%E6%BA%90%E7%A0%81%E6%B3%84%E9%9C%B2%E7%AC%94%E8%AE%B0.md) | 11.1 KB |
+| [05_Vue开发环境搭建与安全笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/JS%E5%BC%80%E5%8F%91/05_Vue%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA%E4%B8%8E%E5%AE%89%E5%85%A8%E7%AC%94%E8%AE%B0.md) | 9.4 KB |
+| [06_微信小程序架构与安全笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/JS%E5%BC%80%E5%8F%91/06_%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%89%E5%85%A8%E7%AC%94%E8%AE%B0.md) | 6.9 KB |
+| [JavaScript零基础安全向学习手册](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/JS%E5%BC%80%E5%8F%91/JavaScript%E9%9B%B6%E5%9F%BA%E7%A1%80%E5%AE%89%E5%85%A8%E5%90%91%E5%AD%A6%E4%B9%A0%E6%89%8B%E5%86%8C.md) | 54.9 KB |
+| [MOC - JS开发](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/JS%E5%BC%80%E5%8F%91/MOC%20-%20JS%E5%BC%80%E5%8F%91.md) | 0.6 KB |
 
-*本类共 9 篇，合计 116.4 KB*
+*本类共 9 篇，合计 114.4 KB*
 
 ### 📂 WEB 开发 / PHP
 
@@ -155,17 +166,17 @@ git clone https://github.com/xed686/Erdamin-s-Obsidian.git
 
 | 笔记 | 大小 |
 | --- | ---: |
-| [PHP超级全局变量与安全笔记](网络安全/WEB开发/PHP开发/01%20PHP超级全局变量与安全笔记.md) | 9.6 KB |
-| [身份验证机制笔记-Cookie_Session_Token](网络安全/WEB开发/PHP开发/02%20身份验证机制笔记-Cookie_Session_Token.md) | 9.9 KB |
-| [PHP弱类型比较漏洞笔记](网络安全/WEB开发/PHP开发/03%20PHP弱类型比较漏洞笔记.md) | 7.3 KB |
-| [PHP生态组件与模板引擎安全笔记](网络安全/WEB开发/PHP开发/04%20PHP生态组件与模板引擎安全笔记.md) | 9.2 KB |
-| [框架开发与代码审计笔记（TP）](网络安全/WEB开发/PHP开发/05%20框架开发与代码审计笔记（TP）.md) | 5.9 KB |
-| [PHP文件相关操作安全笔记](网络安全/WEB开发/PHP开发/06%20PHP文件相关操作安全笔记.md) | 7.8 KB |
-| [PHP代码执行与命令执行安全笔记](网络安全/WEB开发/PHP开发/07%20PHP代码执行与命令执行安全笔记.md) | 8.7 KB |
-| [PHP安全防御机制笔记](网络安全/WEB开发/PHP开发/08%20PHP安全防御机制笔记.md) | 9.4 KB |
-| [MOC - PHP开发](网络安全/WEB开发/PHP开发/MOC%20-%20PHP开发.md) | 0.7 KB |
+| [01_PHP超级全局变量与安全笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/PHP%E5%BC%80%E5%8F%91/01_PHP%E8%B6%85%E7%BA%A7%E5%85%A8%E5%B1%80%E5%8F%98%E9%87%8F%E4%B8%8E%E5%AE%89%E5%85%A8%E7%AC%94%E8%AE%B0.md) | 9.5 KB |
+| [02_身份验证机制笔记-Cookie_Session_Token](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/PHP%E5%BC%80%E5%8F%91/02_%E8%BA%AB%E4%BB%BD%E9%AA%8C%E8%AF%81%E6%9C%BA%E5%88%B6%E7%AC%94%E8%AE%B0-Cookie_Session_Token.md) | 20.0 KB |
+| [03_PHP弱类型比较漏洞笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/PHP%E5%BC%80%E5%8F%91/03_PHP%E5%BC%B1%E7%B1%BB%E5%9E%8B%E6%AF%94%E8%BE%83%E6%BC%8F%E6%B4%9E%E7%AC%94%E8%AE%B0.md) | 7.2 KB |
+| [04_PHP生态组件与模板引擎安全笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/PHP%E5%BC%80%E5%8F%91/04_PHP%E7%94%9F%E6%80%81%E7%BB%84%E4%BB%B6%E4%B8%8E%E6%A8%A1%E6%9D%BF%E5%BC%95%E6%93%8E%E5%AE%89%E5%85%A8%E7%AC%94%E8%AE%B0.md) | 8.9 KB |
+| [05_框架开发与代码审计笔记（TP）](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/PHP%E5%BC%80%E5%8F%91/05_%E6%A1%86%E6%9E%B6%E5%BC%80%E5%8F%91%E4%B8%8E%E4%BB%A3%E7%A0%81%E5%AE%A1%E8%AE%A1%E7%AC%94%E8%AE%B0%EF%BC%88TP%EF%BC%89.md) | 5.8 KB |
+| [06_PHP文件相关操作安全笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/PHP%E5%BC%80%E5%8F%91/06_PHP%E6%96%87%E4%BB%B6%E7%9B%B8%E5%85%B3%E6%93%8D%E4%BD%9C%E5%AE%89%E5%85%A8%E7%AC%94%E8%AE%B0.md) | 7.7 KB |
+| [07_PHP代码执行与命令执行安全笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/PHP%E5%BC%80%E5%8F%91/07_PHP%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E4%B8%8E%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E5%AE%89%E5%85%A8%E7%AC%94%E8%AE%B0.md) | 8.9 KB |
+| [08_PHP安全防御机制笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/PHP%E5%BC%80%E5%8F%91/08_PHP%E5%AE%89%E5%85%A8%E9%98%B2%E5%BE%A1%E6%9C%BA%E5%88%B6%E7%AC%94%E8%AE%B0.md) | 9.2 KB |
+| [MOC - PHP开发](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E5%BC%80%E5%8F%91/PHP%E5%BC%80%E5%8F%91/MOC%20-%20PHP%E5%BC%80%E5%8F%91.md) | 0.6 KB |
 
-*本类共 9 篇，合计 68.5 KB*
+*本类共 9 篇，合计 77.9 KB*
 
 ### 📂 WEB 攻防 / 总纲
 
@@ -174,11 +185,11 @@ git clone https://github.com/xed686/Erdamin-s-Obsidian.git
 
 | 笔记 | 大小 |
 | --- | ---: |
-| [MOC - WEB攻防](网络安全/WEB攻防/MOC%20-%20WEB攻防.md) | 1.1 KB |
-| [MySQL入门笔记+SQL注入](网络安全/WEB攻防/MySQL入门笔记+SQL注入.md) | 38.9 KB |
-| [SRC漏洞挖掘经验笔记](网络安全/WEB攻防/SRC漏洞挖掘经验笔记.md) | 24.7 KB |
+| [MOC - WEB攻防](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/MOC%20-%20WEB%E6%94%BB%E9%98%B2.md) | 2.4 KB |
+| [MySQL入门笔记+SQL注入](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/MySQL%E5%85%A5%E9%97%A8%E7%AC%94%E8%AE%B0%2BSQL%E6%B3%A8%E5%85%A5.md) | 38.2 KB |
+| [SRC漏洞挖掘经验-老手如何一眼看出重点](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/SRC%E6%BC%8F%E6%B4%9E%E6%8C%96%E6%8E%98%E7%BB%8F%E9%AA%8C-%E8%80%81%E6%89%8B%E5%A6%82%E4%BD%95%E4%B8%80%E7%9C%BC%E7%9C%8B%E5%87%BA%E9%87%8D%E7%82%B9.md) | 28.2 KB |
 
-*本类共 3 篇，合计 64.6 KB*
+*本类共 3 篇，合计 68.8 KB*
 
 ### 📂 WEB 攻防 / PortSwigger
 
@@ -187,27 +198,29 @@ git clone https://github.com/xed686/Erdamin-s-Obsidian.git
 
 | 笔记 | 大小 |
 | --- | ---: |
-| [路径穿越漏洞详解](网络安全/WEB攻防/portswigger%20漏洞学习/00%20路径穿越漏洞详解.md) | 4.5 KB |
-| [访问控制漏洞笔记](网络安全/WEB攻防/portswigger%20漏洞学习/01%20访问控制漏洞笔记.md) | 13.7 KB |
-| [认证漏洞笔记](网络安全/WEB攻防/portswigger%20漏洞学习/02%20认证漏洞笔记.md) | 12.6 KB |
-| [SSRF服务端请求伪造完整笔记](网络安全/WEB攻防/portswigger%20漏洞学习/03%20SSRF服务端请求伪造完整笔记.md) | 11.6 KB |
-| [文件上传漏洞笔记](网络安全/WEB攻防/portswigger%20漏洞学习/04%20文件上传漏洞笔记.md) | 24.5 KB |
-| [OS命令注入漏洞笔记V2](网络安全/WEB攻防/portswigger%20漏洞学习/05%20OS命令注入漏洞笔记V2.md) | 29.7 KB |
-| [portswigger 漏洞学习目录](网络安全/WEB攻防/portswigger%20漏洞学习/portswigger%20漏洞学习目录.md) | 1.1 KB |
-| [渗透测试中状态码的速查表](网络安全/WEB攻防/portswigger%20漏洞学习/渗透测试中状态码的速查表.md) | 5.4 KB |
+| [00_路径穿越漏洞详解](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/portswigger%20%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/00_%E8%B7%AF%E5%BE%84%E7%A9%BF%E8%B6%8A%E6%BC%8F%E6%B4%9E%E8%AF%A6%E8%A7%A3.md) | 4.5 KB |
+| [01_访问控制漏洞笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/portswigger%20%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/01_%E8%AE%BF%E9%97%AE%E6%8E%A7%E5%88%B6%E6%BC%8F%E6%B4%9E%E7%AC%94%E8%AE%B0.md) | 13.4 KB |
+| [02_认证漏洞笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/portswigger%20%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/02_%E8%AE%A4%E8%AF%81%E6%BC%8F%E6%B4%9E%E7%AC%94%E8%AE%B0.md) | 12.4 KB |
+| [03_SSRF服务端请求伪造完整笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/portswigger%20%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/03_SSRF%E6%9C%8D%E5%8A%A1%E7%AB%AF%E8%AF%B7%E6%B1%82%E4%BC%AA%E9%80%A0%E5%AE%8C%E6%95%B4%E7%AC%94%E8%AE%B0.md) | 11.5 KB |
+| [04_文件上传漏洞笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/portswigger%20%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/04_%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0%E6%BC%8F%E6%B4%9E%E7%AC%94%E8%AE%B0.md) | 24.2 KB |
+| [05_OS命令注入漏洞笔记V2](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/portswigger%20%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/05_OS%E5%91%BD%E4%BB%A4%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%E7%AC%94%E8%AE%B0V2.md) | 29.3 KB |
+| [CSRF实战-Lab01无防御CSRF完整思路](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/portswigger%20%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/CSRF%E5%AE%9E%E6%88%98-Lab01%E6%97%A0%E9%98%B2%E5%BE%A1CSRF%E5%AE%8C%E6%95%B4%E6%80%9D%E8%B7%AF.md) | 12.5 KB |
+| [SSRF实战-过滤绕过与BlindSSRF-PortSwigger靶场笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/portswigger%20%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/SSRF%E5%AE%9E%E6%88%98-%E8%BF%87%E6%BB%A4%E7%BB%95%E8%BF%87%E4%B8%8EBlindSSRF-PortSwigger%E9%9D%B6%E5%9C%BA%E7%AC%94%E8%AE%B0.md) | 22.4 KB |
+| [portswigger 漏洞学习目录](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/portswigger%20%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/portswigger%20%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0%E7%9B%AE%E5%BD%95.md) | 0.7 KB |
+| [渗透测试中状态码的速查表](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/portswigger%20%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95%E4%B8%AD%E7%8A%B6%E6%80%81%E7%A0%81%E7%9A%84%E9%80%9F%E6%9F%A5%E8%A1%A8.md) | 5.5 KB |
 
-*本类共 8 篇，合计 102.9 KB*
+*本类共 10 篇，合计 136.3 KB*
 
-### 📂 WEB 攻防 / 小迪网课
+### 📂 WEB 攻防 / 小迪网课总纲
 
 > 配套网课的实战专项总纲。
 
 
 | 笔记 | 大小 |
 | --- | ---: |
-| [MOC - 小迪网课漏洞学习](网络安全/WEB攻防/小迪网课漏洞学习/MOC%20-%20小迪网课漏洞学习.md) | 0.4 KB |
+| [MOC - 小迪网课漏洞学习](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/MOC%20-%20%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0.md) | 5.5 KB |
 
-*本类共 1 篇，合计 0.4 KB*
+*本类共 1 篇，合计 5.5 KB*
 
 ### 📂 WEB 攻防 / SQL 注入实战
 
@@ -216,51 +229,144 @@ git clone https://github.com/xed686/Erdamin-s-Obsidian.git
 
 | 笔记 | 大小 |
 | --- | ---: |
-| [SQL注入全数据库类型实战笔记](网络安全/WEB攻防/小迪网课漏洞学习/SQL注入/00%20SQL注入全数据库类型实战笔记.md) | 22.4 KB |
-| [SQL注入实战进阶笔记_参数类型与数据传输格式](网络安全/WEB攻防/小迪网课漏洞学习/SQL注入/01%20SQL注入实战进阶笔记_参数类型与数据传输格式.md) | 12.0 KB |
-| [HTTP请求头注入面与增删改查注入思路笔记](网络安全/WEB攻防/小迪网课漏洞学习/SQL注入/02%20HTTP请求头注入面与增删改查注入思路笔记.md) | 16.9 KB |
-| [SQL盲注报错原理笔记](网络安全/WEB攻防/小迪网课漏洞学习/SQL注入/03%20SQL盲注报错原理笔记.md) | 20.0 KB |
-| [MySQL高权限注入利用笔记](网络安全/WEB攻防/小迪网课漏洞学习/SQL注入/04%20MySQL高权限注入利用笔记.md) | 21.5 KB |
-| [SQL注入-堆叠注入与二次注入](网络安全/WEB攻防/小迪网课漏洞学习/SQL注入/05%20SQL注入-堆叠注入与二次注入.md) | 23.2 KB |
-| [工具使用-SQLMap使用指南](网络安全/WEB攻防/小迪网课漏洞学习/SQL注入/07%20工具使用-SQLMap使用指南.md) | 23.3 KB |
-| [MOC - SQL注入](网络安全/WEB攻防/小迪网课漏洞学习/SQL注入/MOC%20-%20SQL注入.md) | 1.4 KB |
+| [00_SQL注入全数据库类型实战笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/SQL%E6%B3%A8%E5%85%A5/00_SQL%E6%B3%A8%E5%85%A5%E5%85%A8%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B1%BB%E5%9E%8B%E5%AE%9E%E6%88%98%E7%AC%94%E8%AE%B0.md) | 22.2 KB |
+| [01_SQL注入实战进阶笔记_参数类型与数据传输格式](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/SQL%E6%B3%A8%E5%85%A5/01_SQL%E6%B3%A8%E5%85%A5%E5%AE%9E%E6%88%98%E8%BF%9B%E9%98%B6%E7%AC%94%E8%AE%B0_%E5%8F%82%E6%95%B0%E7%B1%BB%E5%9E%8B%E4%B8%8E%E6%95%B0%E6%8D%AE%E4%BC%A0%E8%BE%93%E6%A0%BC%E5%BC%8F.md) | 11.8 KB |
+| [02_HTTP请求头注入面与增删改查注入思路笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/SQL%E6%B3%A8%E5%85%A5/02_HTTP%E8%AF%B7%E6%B1%82%E5%A4%B4%E6%B3%A8%E5%85%A5%E9%9D%A2%E4%B8%8E%E5%A2%9E%E5%88%A0%E6%94%B9%E6%9F%A5%E6%B3%A8%E5%85%A5%E6%80%9D%E8%B7%AF%E7%AC%94%E8%AE%B0.md) | 16.8 KB |
+| [03_SQL盲注报错原理笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/SQL%E6%B3%A8%E5%85%A5/03_SQL%E7%9B%B2%E6%B3%A8%E6%8A%A5%E9%94%99%E5%8E%9F%E7%90%86%E7%AC%94%E8%AE%B0.md) | 19.8 KB |
+| [04_MySQL高权限注入利用笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/SQL%E6%B3%A8%E5%85%A5/04_MySQL%E9%AB%98%E6%9D%83%E9%99%90%E6%B3%A8%E5%85%A5%E5%88%A9%E7%94%A8%E7%AC%94%E8%AE%B0.md) | 21.3 KB |
+| [05_SQL注入-堆叠注入与二次注入](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/SQL%E6%B3%A8%E5%85%A5/05_SQL%E6%B3%A8%E5%85%A5-%E5%A0%86%E5%8F%A0%E6%B3%A8%E5%85%A5%E4%B8%8E%E4%BA%8C%E6%AC%A1%E6%B3%A8%E5%85%A5.md) | 23.1 KB |
+| [07_工具使用-SQLMap使用指南](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/SQL%E6%B3%A8%E5%85%A5/07_%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8-SQLMap%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.md) | 23.2 KB |
+| [MOC - SQLMap 工具专题](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/SQL%E6%B3%A8%E5%85%A5/%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8-/MOC%20-%20SQLMap%20%E5%B7%A5%E5%85%B7%E4%B8%93%E9%A2%98.md) | 1.0 KB |
+| [MOC - SQL注入](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/SQL%E6%B3%A8%E5%85%A5/MOC%20-%20SQL%E6%B3%A8%E5%85%A5.md) | 1.5 KB |
+| [SQLMap工作原理笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/SQL%E6%B3%A8%E5%85%A5/%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8-/SQLMap%E5%B7%A5%E4%BD%9C%E5%8E%9F%E7%90%86%E7%AC%94%E8%AE%B0.md) | 13.5 KB |
+| [SQL注入点工具化利用全面工作流](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/SQL%E6%B3%A8%E5%85%A5/%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8-/SQL%E6%B3%A8%E5%85%A5%E7%82%B9%E5%B7%A5%E5%85%B7%E5%8C%96%E5%88%A9%E7%94%A8%E5%85%A8%E9%9D%A2%E5%B7%A5%E4%BD%9C%E6%B5%81.md) | 13.7 KB |
 
-*本类共 8 篇，合计 140.9 KB*
+*本类共 11 篇，合计 167.9 KB*
 
-### 📂 代码审计 / 总纲
+### 📂 WEB 攻防 / XSS 跨站
 
-> 代码审计总纲。
-
-
-| 笔记 | 大小 |
-| --- | ---: |
-| [MOC - 代码审计](网络安全/代码审计/MOC%20-%20代码审计.md) | 0.4 KB |
-
-*本类共 1 篇，合计 0.4 KB*
-
-### 📂 代码审计 / JS
-
-> 前端 JS 源码还原的工作流整理。
+> 从原理与三大类型，到文件类型触发、框架变体、攻击利用与防护绕过。
 
 
 | 笔记 | 大小 |
 | --- | ---: |
-| [前端JS源码还原工作流source-detector-shuji-workflow](网络安全/代码审计/JS/前端JS源码还原工作流source-detector-shuji-workflow.md) | 5.5 KB |
+| [00_XSS跨站-原理与三大类型](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/XSS%E8%B7%A8%E7%AB%99/00_XSS%E8%B7%A8%E7%AB%99-%E5%8E%9F%E7%90%86%E4%B8%8E%E4%B8%89%E5%A4%A7%E7%B1%BB%E5%9E%8B.md) | 33.4 KB |
+| [01_XSS跨站-文件类型与功能逻辑触发](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/XSS%E8%B7%A8%E7%AB%99/01_XSS%E8%B7%A8%E7%AB%99-%E6%96%87%E4%BB%B6%E7%B1%BB%E5%9E%8B%E4%B8%8E%E5%8A%9F%E8%83%BD%E9%80%BB%E8%BE%91%E8%A7%A6%E5%8F%91.md) | 22.9 KB |
+| [02_XSS跨站-框架与浏览器层变体](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/XSS%E8%B7%A8%E7%AB%99/02_XSS%E8%B7%A8%E7%AB%99-%E6%A1%86%E6%9E%B6%E4%B8%8E%E6%B5%8F%E8%A7%88%E5%99%A8%E5%B1%82%E5%8F%98%E4%BD%93.md) | 22.1 KB |
+| [03_XSS跨站-攻击利用手法](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/XSS%E8%B7%A8%E7%AB%99/03_XSS%E8%B7%A8%E7%AB%99-%E6%94%BB%E5%87%BB%E5%88%A9%E7%94%A8%E6%89%8B%E6%B3%95.md) | 20.9 KB |
+| [04_XSS跨站-防护机制与绕过](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/XSS%E8%B7%A8%E7%AB%99/04_XSS%E8%B7%A8%E7%AB%99-%E9%98%B2%E6%8A%A4%E6%9C%BA%E5%88%B6%E4%B8%8E%E7%BB%95%E8%BF%87.md) | 34.3 KB |
+| [MOC - XSS跨站](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/XSS%E8%B7%A8%E7%AB%99/MOC%20-%20XSS%E8%B7%A8%E7%AB%99.md) | 2.6 KB |
+| [XSS-labs实战复盘-绕过技巧与原理全解](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/XSS%E8%B7%A8%E7%AB%99/XSS-labs%E5%AE%9E%E6%88%98%E5%A4%8D%E7%9B%98-%E7%BB%95%E8%BF%87%E6%8A%80%E5%B7%A7%E4%B8%8E%E5%8E%9F%E7%90%86%E5%85%A8%E8%A7%A3.md) | 18.5 KB |
+| [XSStrike工具使用说明](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/XSS%E8%B7%A8%E7%AB%99/XSStrike%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md) | 11.5 KB |
+| [XSS实战测试工作流](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/XSS%E8%B7%A8%E7%AB%99/XSS%E5%AE%9E%E6%88%98%E6%B5%8B%E8%AF%95%E5%B7%A5%E4%BD%9C%E6%B5%81.md) | 12.7 KB |
+| [localStorage-XSS答疑-受害范围与黑白盒区分_1](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/XSS%E8%B7%A8%E7%AB%99/localStorage-XSS%E7%AD%94%E7%96%91-%E5%8F%97%E5%AE%B3%E8%8C%83%E5%9B%B4%E4%B8%8E%E9%BB%91%E7%99%BD%E7%9B%92%E5%8C%BA%E5%88%86_1.md) | 9.6 KB |
 
-*本类共 1 篇，合计 5.5 KB*
+*本类共 10 篇，合计 188.6 KB*
+
+### 📂 WEB 攻防 / 反序列化漏洞
+
+> PHP 魔术方法、原生类利用、原理全集、属性可见性与字符逃逸、Phar 与跨语言对比。
+
+
+| 笔记 | 大小 |
+| --- | ---: |
+| [00_PHP反序列化漏洞-原理与利用全集](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E/00_PHP%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E-%E5%8E%9F%E7%90%86%E4%B8%8E%E5%88%A9%E7%94%A8%E5%85%A8%E9%9B%86.md) | 48.9 KB |
+| [01_PHP反序列化-原生类利用(XSS-SSRF-XXE)](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E/01_PHP%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96-%E5%8E%9F%E7%94%9F%E7%B1%BB%E5%88%A9%E7%94%A8%28XSS-SSRF-XXE%29.md) | 55.4 KB |
+| [02_PHP反序列化漏洞-原理与利用全集](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E/02_PHP%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E-%E5%8E%9F%E7%90%86%E4%B8%8E%E5%88%A9%E7%94%A8%E5%85%A8%E9%9B%86.md) | 27.8 KB |
+| [03_PHP反序列化-Phar反序列化与框架利用工具](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E/03_PHP%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96-Phar%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E4%B8%8E%E6%A1%86%E6%9E%B6%E5%88%A9%E7%94%A8%E5%B7%A5%E5%85%B7.md) | 19.1 KB |
+| [PHP反序列化-属性可见性与字符逃逸](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E/PHP%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96-%E5%B1%9E%E6%80%A7%E5%8F%AF%E8%A7%81%E6%80%A7%E4%B8%8E%E5%AD%97%E7%AC%A6%E9%80%83%E9%80%B8.md) | 24.7 KB |
+| [PHP类基础与魔术方法-零基础讲透](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E/%E9%AD%94%E6%9C%AF%E6%96%B9%E6%B3%95%E5%BC%80%E5%8F%91%E7%A4%BA%E4%BE%8B/PHP%E7%B1%BB%E5%9F%BA%E7%A1%80%E4%B8%8E%E9%AD%94%E6%9C%AF%E6%96%B9%E6%B3%95-%E9%9B%B6%E5%9F%BA%E7%A1%80%E8%AE%B2%E9%80%8F.md) | 18.3 KB |
+| [反序列化(Deserialization)漏洞与攻防](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E/%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%28Deserialization%29%E6%BC%8F%E6%B4%9E%E4%B8%8E%E6%94%BB%E9%98%B2.md) | 31.5 KB |
+| [跨语言反序列化漏洞-Java_Python_NET_Ruby_Node横向对比](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E/%E8%B7%A8%E8%AF%AD%E8%A8%80%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E-Java_Python_NET_Ruby_Node%E6%A8%AA%E5%90%91%E5%AF%B9%E6%AF%94.md) | 21.4 KB |
+
+*本类共 8 篇，合计 247.2 KB*
+
+### 📂 WEB 攻防 / SSRF 服务端请求伪造
+
+> SSRF 原理、过滤绕过、Blind SSRF 与靶场实战。
+
+
+| 笔记 | 大小 |
+| --- | ---: |
+| [00_SSRF服务端请求伪造-整理笔记_2 (2)](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/SSRF%E6%9C%8D%E5%8A%A1%E7%AB%AF%E4%BC%AA%E9%80%A0/00_SSRF%E6%9C%8D%E5%8A%A1%E7%AB%AF%E8%AF%B7%E6%B1%82%E4%BC%AA%E9%80%A0-%E6%95%B4%E7%90%86%E7%AC%94%E8%AE%B0_2%20%282%29.md) | 50.9 KB |
+| [01_SSRF实战挖掘-功能点识别与工具辅助](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/SSRF%E6%9C%8D%E5%8A%A1%E7%AB%AF%E4%BC%AA%E9%80%A0/01_SSRF%E5%AE%9E%E6%88%98%E6%8C%96%E6%8E%98-%E5%8A%9F%E8%83%BD%E7%82%B9%E8%AF%86%E5%88%AB%E4%B8%8E%E5%B7%A5%E5%85%B7%E8%BE%85%E5%8A%A9.md) | 11.6 KB |
+| [Auto-SSRF工具原理与使用笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/SSRF%E6%9C%8D%E5%8A%A1%E7%AB%AF%E4%BC%AA%E9%80%A0/Auto-SSRF%E5%B7%A5%E5%85%B7%E5%8E%9F%E7%90%86%E4%B8%8E%E4%BD%BF%E7%94%A8%E7%AC%94%E8%AE%B0.md) | 8.2 KB |
+| [HaE规则速查表-我的适配版](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/SSRF%E6%9C%8D%E5%8A%A1%E7%AB%AF%E4%BC%AA%E9%80%A0/HaE%E8%A7%84%E5%88%99%E9%80%9F%E6%9F%A5%E8%A1%A8-%E6%88%91%E7%9A%84%E9%80%82%E9%85%8D%E7%89%88.md) | 11.8 KB |
+
+*本类共 4 篇，合计 82.5 KB*
+
+### 📂 WEB 攻防 / SSTI 模板注入
+
+> 服务端模板注入原理与利用。
+
+
+| 笔记 | 大小 |
+| --- | ---: |
+| [SSTI服务端模板注入-原理与黑盒白盒利用笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/SSTI%E6%A8%A1%E6%9D%BF%E6%B3%A8%E5%85%A5/SSTI%E6%9C%8D%E5%8A%A1%E7%AB%AF%E6%A8%A1%E6%9D%BF%E6%B3%A8%E5%85%A5-%E5%8E%9F%E7%90%86%E4%B8%8E%E9%BB%91%E7%9B%92%E7%99%BD%E7%9B%92%E5%88%A9%E7%94%A8%E7%AC%94%E8%AE%B0.md) | 21.6 KB |
+
+*本类共 1 篇，合计 21.6 KB*
+
+### 📂 WEB 攻防 / XXE 外部实体注入
+
+> XML 外部实体注入原理与黑盒白盒利用全集。
+
+
+| 笔记 | 大小 |
+| --- | ---: |
+| [XXE漏洞-原理与黑盒白盒利用全集](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/XXE%E5%A4%96%E9%83%A8%E5%AE%9E%E4%BD%93%E6%B3%A8%E5%85%A5/XXE%E6%BC%8F%E6%B4%9E-%E5%8E%9F%E7%90%86%E4%B8%8E%E9%BB%91%E7%9B%92%E7%99%BD%E7%9B%92%E5%88%A9%E7%94%A8%E5%85%A8%E9%9B%86.md) | 63.1 KB |
+
+*本类共 1 篇，合计 63.1 KB*
+
+### 📂 WEB 攻防 / 文件相关漏洞
+
+> 文件上传、下载、包含与路径穿越等文件类漏洞专题。
+
+
+| 笔记 | 大小 |
+| --- | ---: |
+| [00_文件上传漏洞-原理与绕过全集](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/%E6%96%87%E4%BB%B6%E7%9B%B8%E5%85%B3%E6%BC%8F%E6%B4%9E/00_%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0%E6%BC%8F%E6%B4%9E-%E5%8E%9F%E7%90%86%E4%B8%8E%E7%BB%95%E8%BF%87%E5%85%A8%E9%9B%86.md) | 19.5 KB |
+| [01_文件包含漏洞-原理与利用全集](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/%E6%96%87%E4%BB%B6%E7%9B%B8%E5%85%B3%E6%BC%8F%E6%B4%9E/01_%E6%96%87%E4%BB%B6%E5%8C%85%E5%90%AB%E6%BC%8F%E6%B4%9E-%E5%8E%9F%E7%90%86%E4%B8%8E%E5%88%A9%E7%94%A8%E5%85%A8%E9%9B%86.md) | 53.2 KB |
+| [01_文件包含漏洞LFI与RFI-原理与黑盒白盒利用笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/%E6%96%87%E4%BB%B6%E7%9B%B8%E5%85%B3%E6%BC%8F%E6%B4%9E/01_%E6%96%87%E4%BB%B6%E5%8C%85%E5%90%AB%E6%BC%8F%E6%B4%9ELFI%E4%B8%8ERFI-%E5%8E%9F%E7%90%86%E4%B8%8E%E9%BB%91%E7%9B%92%E7%99%BD%E7%9B%92%E5%88%A9%E7%94%A8%E7%AC%94%E8%AE%B0.md) | 25.8 KB |
+| [02_任意文件下载漏洞-原理与利用全集](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/%E6%96%87%E4%BB%B6%E7%9B%B8%E5%85%B3%E6%BC%8F%E6%B4%9E/02_%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E4%B8%8B%E8%BD%BD%E6%BC%8F%E6%B4%9E-%E5%8E%9F%E7%90%86%E4%B8%8E%E5%88%A9%E7%94%A8%E5%85%A8%E9%9B%86.md) | 32.8 KB |
+
+*本类共 4 篇，合计 131.3 KB*
+
+### 📂 WEB 攻防 / CSRF 与 RCE
+
+> CSRF 跨站请求伪造原理与绕过、RCE 远程代码/命令执行专题。
+
+
+| 笔记 | 大小 |
+| --- | ---: |
+| [CSRF跨站请求伪造-原理与绕过](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/CSRF%E8%B7%A8%E7%AB%99%E8%AF%B7%E6%B1%82%E4%BC%AA%E9%80%A0/CSRF%E8%B7%A8%E7%AB%99%E8%AF%B7%E6%B1%82%E4%BC%AA%E9%80%A0-%E5%8E%9F%E7%90%86%E4%B8%8E%E7%BB%95%E8%BF%87.md) | 17.0 KB |
+| [RCE远程代码执行与命令执行-原理与黑盒白盒利用笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/RCE%E6%BC%8F%E6%B4%9E/RCE%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E4%B8%8E%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C-%E5%8E%9F%E7%90%86%E4%B8%8E%E9%BB%91%E7%9B%92%E7%99%BD%E7%9B%92%E5%88%A9%E7%94%A8%E7%AC%94%E8%AE%B0.md) | 30.7 KB |
+
+*本类共 2 篇，合计 47.8 KB*
+
+### 📂 代码审计
+
+> 代码审计总纲与前端 JS 源码还原工作流。
+
+
+| 笔记 | 大小 |
+| --- | ---: |
+| [MOC - 代码审计](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BB%A3%E7%A0%81%E5%AE%A1%E8%AE%A1/MOC%20-%20%E4%BB%A3%E7%A0%81%E5%AE%A1%E8%AE%A1.md) | 0.4 KB |
+| [前端JS源码还原工作流source-detector-shuji-workflow](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BB%A3%E7%A0%81%E5%AE%A1%E8%AE%A1/JS/%E5%89%8D%E7%AB%AFJS%E6%BA%90%E7%A0%81%E8%BF%98%E5%8E%9F%E5%B7%A5%E4%BD%9C%E6%B5%81source-detector-shuji-workflow.md) | 5.4 KB |
+
+*本类共 2 篇，合计 5.7 KB*
 
 ### 📂 信息收集 / 总纲
 
-> 信息收集总纲。
+> 信息收集总纲与鉴权/身份验证技术全景。
 
 
 | 笔记 | 大小 |
 | --- | ---: |
-| [MOC - 信息收集](网络安全/信息收集/MOC%20-%20信息收集.md) | 1.2 KB |
-| [信息收集](网络安全/信息收集/信息收集.md) | 0.6 KB |
-| [鉴权与身份验证技术全景笔记](网络安全/信息收集/鉴权与身份验证技术全景笔记.md) | 11.0 KB |
+| [MOC - 信息收集](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86/MOC%20-%20%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86.md) | 1.2 KB |
+| [信息收集](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86.md) | 0.6 KB |
+| [鉴权与身份验证技术全景笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86/%E9%89%B4%E6%9D%83%E4%B8%8E%E8%BA%AB%E4%BB%BD%E9%AA%8C%E8%AF%81%E6%8A%80%E6%9C%AF%E5%85%A8%E6%99%AF%E7%AC%94%E8%AE%B0.md) | 11.5 KB |
 
-*本类共 3 篇，合计 12.8 KB*
+*本类共 3 篇，合计 13.2 KB*
 
 ### 📂 信息收集 / APP
 
@@ -269,13 +375,13 @@ git clone https://github.com/xed686/Erdamin-s-Obsidian.git
 
 | 笔记 | 大小 |
 | --- | ---: |
-| [AppInfoScanner工具介绍与使用方法](网络安全/信息收集/APP%28资产收集%20动静态编译%29/01-AppInfoScanner工具介绍与使用方法.md) | 5.4 KB |
-| [MobSF工具介绍与使用方法](网络安全/信息收集/APP%28资产收集%20动静态编译%29/02-MobSF工具介绍与使用方法.md) | 5.4 KB |
-| [APP渗透测试学习笔记01](网络安全/信息收集/APP%28资产收集%20动静态编译%29/APP渗透测试学习笔记01.md) | 5.1 KB |
-| [MOC - APP资产收集](网络安全/信息收集/APP%28资产收集%20动静态编译%29/MOC%20-%20APP资产收集.md) | 0.5 KB |
-| [工作流-APP渗透测试工具联动工作流](网络安全/信息收集/APP%28资产收集%20动静态编译%29/工作流-APP渗透测试工具联动工作流.md) | 6.7 KB |
+| [01-AppInfoScanner工具介绍与使用方法](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86/APP%28%E8%B5%84%E4%BA%A7%E6%94%B6%E9%9B%86%20%E5%8A%A8%E9%9D%99%E6%80%81%E7%BC%96%E8%AF%91%29/01-AppInfoScanner%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D%E4%B8%8E%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95.md) | 5.2 KB |
+| [02-MobSF工具介绍与使用方法](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86/APP%28%E8%B5%84%E4%BA%A7%E6%94%B6%E9%9B%86%20%E5%8A%A8%E9%9D%99%E6%80%81%E7%BC%96%E8%AF%91%29/02-MobSF%E5%B7%A5%E5%85%B7%E4%BB%8B%E7%BB%8D%E4%B8%8E%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95.md) | 5.3 KB |
+| [APP渗透测试学习笔记01](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86/APP%28%E8%B5%84%E4%BA%A7%E6%94%B6%E9%9B%86%20%E5%8A%A8%E9%9D%99%E6%80%81%E7%BC%96%E8%AF%91%29/APP%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B001.md) | 5.0 KB |
+| [MOC - APP资产收集](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86/APP%28%E8%B5%84%E4%BA%A7%E6%94%B6%E9%9B%86%20%E5%8A%A8%E9%9D%99%E6%80%81%E7%BC%96%E8%AF%91%29/MOC%20-%20APP%E8%B5%84%E4%BA%A7%E6%94%B6%E9%9B%86.md) | 0.5 KB |
+| [工作流-APP渗透测试工具联动工作流](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86/APP%28%E8%B5%84%E4%BA%A7%E6%94%B6%E9%9B%86%20%E5%8A%A8%E9%9D%99%E6%80%81%E7%BC%96%E8%AF%91%29/%E5%B7%A5%E4%BD%9C%E6%B5%81-APP%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95%E5%B7%A5%E5%85%B7%E8%81%94%E5%8A%A8%E5%B7%A5%E4%BD%9C%E6%B5%81.md) | 6.5 KB |
 
-*本类共 5 篇，合计 23.2 KB*
+*本类共 5 篇，合计 22.6 KB*
 
 ### 📂 信息收集 / Web 工具链
 
@@ -284,15 +390,15 @@ git clone https://github.com/xed686/Erdamin-s-Obsidian.git
 
 | 笔记 | 大小 |
 | --- | ---: |
-| [nuclei-工具说明](网络安全/信息收集/web%28子域名收集%20目录%20漏洞扫描%29/01-nuclei-工具说明.md) | 3.5 KB |
-| [ffuf-工具说明](网络安全/信息收集/web%28子域名收集%20目录%20漏洞扫描%29/02-ffuf-工具说明.md) | 3.4 KB |
-| [subfinder-工具说明](网络安全/信息收集/web%28子域名收集%20目录%20漏洞扫描%29/03-subfinder-工具说明.md) | 4.1 KB |
-| [httpx-usage-guide](网络安全/信息收集/web%28子域名收集%20目录%20漏洞扫描%29/04-httpx-usage-guide.md) | 9.0 KB |
-| [naabu-usage-guide](网络安全/信息收集/web%28子域名收集%20目录%20漏洞扫描%29/05-naabu-usage-guide.md) | 5.3 KB |
-| [MOC - Web资产收集](网络安全/信息收集/web%28子域名收集%20目录%20漏洞扫描%29/MOC%20-%20Web资产收集.md) | 0.6 KB |
-| [工作流-web资产收集到漏洞验证](网络安全/信息收集/web%28子域名收集%20目录%20漏洞扫描%29/工作流-web资产收集到漏洞验证.md) | 4.4 KB |
+| [01-nuclei-工具说明](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86/web%28%E5%AD%90%E5%9F%9F%E5%90%8D%E6%94%B6%E9%9B%86%20%E7%9B%AE%E5%BD%95%20%E6%BC%8F%E6%B4%9E%E6%89%AB%E6%8F%8F%29/01-nuclei-%E5%B7%A5%E5%85%B7%E8%AF%B4%E6%98%8E.md) | 3.4 KB |
+| [02-ffuf-工具说明](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86/web%28%E5%AD%90%E5%9F%9F%E5%90%8D%E6%94%B6%E9%9B%86%20%E7%9B%AE%E5%BD%95%20%E6%BC%8F%E6%B4%9E%E6%89%AB%E6%8F%8F%29/02-ffuf-%E5%B7%A5%E5%85%B7%E8%AF%B4%E6%98%8E.md) | 3.3 KB |
+| [03-subfinder-工具说明](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86/web%28%E5%AD%90%E5%9F%9F%E5%90%8D%E6%94%B6%E9%9B%86%20%E7%9B%AE%E5%BD%95%20%E6%BC%8F%E6%B4%9E%E6%89%AB%E6%8F%8F%29/03-subfinder-%E5%B7%A5%E5%85%B7%E8%AF%B4%E6%98%8E.md) | 4.0 KB |
+| [04-httpx-usage-guide](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86/web%28%E5%AD%90%E5%9F%9F%E5%90%8D%E6%94%B6%E9%9B%86%20%E7%9B%AE%E5%BD%95%20%E6%BC%8F%E6%B4%9E%E6%89%AB%E6%8F%8F%29/04-httpx-usage-guide.md) | 8.8 KB |
+| [05-naabu-usage-guide](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86/web%28%E5%AD%90%E5%9F%9F%E5%90%8D%E6%94%B6%E9%9B%86%20%E7%9B%AE%E5%BD%95%20%E6%BC%8F%E6%B4%9E%E6%89%AB%E6%8F%8F%29/05-naabu-usage-guide.md) | 5.2 KB |
+| [MOC - Web资产收集](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86/web%28%E5%AD%90%E5%9F%9F%E5%90%8D%E6%94%B6%E9%9B%86%20%E7%9B%AE%E5%BD%95%20%E6%BC%8F%E6%B4%9E%E6%89%AB%E6%8F%8F%29/MOC%20-%20Web%E8%B5%84%E4%BA%A7%E6%94%B6%E9%9B%86.md) | 0.5 KB |
+| [工作流-web资产收集到漏洞验证](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86/web%28%E5%AD%90%E5%9F%9F%E5%90%8D%E6%94%B6%E9%9B%86%20%E7%9B%AE%E5%BD%95%20%E6%BC%8F%E6%B4%9E%E6%89%AB%E6%8F%8F%29/%E5%B7%A5%E4%BD%9C%E6%B5%81-web%E8%B5%84%E4%BA%A7%E6%94%B6%E9%9B%86%E5%88%B0%E6%BC%8F%E6%B4%9E%E9%AA%8C%E8%AF%81.md) | 4.3 KB |
 
-*本类共 7 篇，合计 30.2 KB*
+*本类共 7 篇，合计 29.5 KB*
 
 ### 📂 信息收集 / 供应链打点
 
@@ -301,9 +407,9 @@ git clone https://github.com/xed686/Erdamin-s-Obsidian.git
 
 | 笔记 | 大小 |
 | --- | ---: |
-| [信息收集与供应链打点思路](网络安全/信息收集/公众号与供应链打点思路/信息收集与供应链打点思路.md) | 5.5 KB |
+| [信息收集与供应链打点思路](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%B8%8E%E4%BE%9B%E5%BA%94%E9%93%BE%E6%89%93%E7%82%B9%E6%80%9D%E8%B7%AF/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86%E4%B8%8E%E4%BE%9B%E5%BA%94%E9%93%BE%E6%89%93%E7%82%B9%E6%80%9D%E8%B7%AF.md) | 5.4 KB |
 
-*本类共 1 篇，合计 5.5 KB*
+*本类共 1 篇，合计 5.4 KB*
 
 ### 📂 信息收集 / 小程序
 
@@ -312,13 +418,64 @@ git clone https://github.com/xed686/Erdamin-s-Obsidian.git
 
 | 笔记 | 大小 |
 | --- | ---: |
-| [MOC - 小程序安全](网络安全/信息收集/小程序%28源码调试与扫描%29/MOC%20-%20小程序安全.md) | 0.5 KB |
-| [e0e1-wx-gui-使用教程工作流](网络安全/信息收集/小程序%28源码调试与扫描%29/e0e1-wx-gui-使用教程工作流.md) | 4.8 KB |
-| [e0e1README](网络安全/信息收集/小程序%28源码调试与扫描%29/e0e1README.md) | 3.6 KB |
-| [小程序安全测试笔记](网络安全/信息收集/小程序%28源码调试与扫描%29/小程序安全测试笔记.md) | 2.3 KB |
-| [详细介绍e0e1tools](网络安全/信息收集/小程序%28源码调试与扫描%29/详细介绍e0e1tools.md) | 9.4 KB |
+| [MOC - 小程序安全](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86/%E5%B0%8F%E7%A8%8B%E5%BA%8F%28%E6%BA%90%E7%A0%81%E8%B0%83%E8%AF%95%E4%B8%8E%E6%89%AB%E6%8F%8F%29/MOC%20-%20%E5%B0%8F%E7%A8%8B%E5%BA%8F%E5%AE%89%E5%85%A8.md) | 0.5 KB |
+| [e0e1-wx-gui-使用教程工作流](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86/%E5%B0%8F%E7%A8%8B%E5%BA%8F%28%E6%BA%90%E7%A0%81%E8%B0%83%E8%AF%95%E4%B8%8E%E6%89%AB%E6%8F%8F%29/e0e1-wx-gui-%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B%E5%B7%A5%E4%BD%9C%E6%B5%81.md) | 4.6 KB |
+| [e0e1README](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86/%E5%B0%8F%E7%A8%8B%E5%BA%8F%28%E6%BA%90%E7%A0%81%E8%B0%83%E8%AF%95%E4%B8%8E%E6%89%AB%E6%8F%8F%29/e0e1README.md) | 3.5 KB |
+| [小程序安全测试笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86/%E5%B0%8F%E7%A8%8B%E5%BA%8F%28%E6%BA%90%E7%A0%81%E8%B0%83%E8%AF%95%E4%B8%8E%E6%89%AB%E6%8F%8F%29/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E5%AE%89%E5%85%A8%E6%B5%8B%E8%AF%95%E7%AC%94%E8%AE%B0.md) | 2.2 KB |
+| [详细介绍e0e1tools](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86/%E5%B0%8F%E7%A8%8B%E5%BA%8F%28%E6%BA%90%E7%A0%81%E8%B0%83%E8%AF%95%E4%B8%8E%E6%89%AB%E6%8F%8F%29/%E8%AF%A6%E7%BB%86%E4%BB%8B%E7%BB%8De0e1tools.md) | 9.2 KB |
 
-*本类共 5 篇，合计 20.5 KB*
+*本类共 5 篇，合计 20.0 KB*
+
+### 📂 🎯 最近发展区
+
+> 认证与跨域进阶：OAuth、Cookie 三属性、CORS、密码重置、CSRF token，每篇都从地基讲到绕法。
+
+
+| 笔记 | 大小 |
+| --- | ---: |
+| [01-OAuth-redirect_uri与state](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%80%E8%BF%91%E5%8F%91%E5%B1%95%E5%8C%BA/01-OAuth-redirect_uri%E4%B8%8Estate.md) | 15.6 KB |
+| [02-Cookie三属性](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%80%E8%BF%91%E5%8F%91%E5%B1%95%E5%8C%BA/02-Cookie%E4%B8%89%E5%B1%9E%E6%80%A7.md) | 12.1 KB |
+| [03-CORS](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%80%E8%BF%91%E5%8F%91%E5%B1%95%E5%8C%BA/03-CORS.md) | 14.1 KB |
+| [04-密码重置](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%80%E8%BF%91%E5%8F%91%E5%B1%95%E5%8C%BA/04-%E5%AF%86%E7%A0%81%E9%87%8D%E7%BD%AE.md) | 13.5 KB |
+| [05-CSRF-token](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%80%E8%BF%91%E5%8F%91%E5%B1%95%E5%8C%BA/05-CSRF-token.md) | 14.7 KB |
+
+*本类共 5 篇，合计 70.1 KB*
+
+### 📂 🤖 AI 赋能
+
+> MCP / Skill、提示注入与破甲案例、Workflow 实战与 AI 时代漏洞趋势。
+
+
+| 笔记 | 大小 |
+| --- | ---: |
+| [00_MCP与Skill整理笔记](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/AI%E8%B5%8B%E8%83%BD/00_MCP%E4%B8%8ESkill%E6%95%B4%E7%90%86%E7%AC%94%E8%AE%B0.md) | 14.5 KB |
+| [01_AI赋能网络安全-Agent工具横评](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/AI%E8%B5%8B%E8%83%BD/01_AI%E8%B5%8B%E8%83%BD%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8-Agent%E5%B7%A5%E5%85%B7%E6%A8%AA%E8%AF%84.md) | 10.0 KB |
+| [02_AI赋能网络安全-WorkflowAgent与模型选型](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/AI%E8%B5%8B%E8%83%BD/02_AI%E8%B5%8B%E8%83%BD%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8-WorkflowAgent%E4%B8%8E%E6%A8%A1%E5%9E%8B%E9%80%89%E5%9E%8B.md) | 30.3 KB |
+| [03_AI赋能网络安全-Skill蒸馏与编写规范](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/AI%E8%B5%8B%E8%83%BD/03_AI%E8%B5%8B%E8%83%BD%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8-Skill%E8%92%B8%E9%A6%8F%E4%B8%8E%E7%BC%96%E5%86%99%E8%A7%84%E8%8C%83.md) | 28.8 KB |
+| [04_AI赋能网络安全-DSH插件化Workflow实战](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/AI%E8%B5%8B%E8%83%BD/04_AI%E8%B5%8B%E8%83%BD%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8-DSH%E6%8F%92%E4%BB%B6%E5%8C%96Workflow%E5%AE%9E%E6%88%98.md) | 30.7 KB |
+| [05_AI赋能网络安全-提示注入与破甲四案例](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/AI%E8%B5%8B%E8%83%BD/05_AI%E8%B5%8B%E8%83%BD%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8-%E6%8F%90%E7%A4%BA%E6%B3%A8%E5%85%A5%E4%B8%8E%E7%A0%B4%E7%94%B2%E5%9B%9B%E6%A1%88%E4%BE%8B.md) | 40.6 KB |
+| [AI时代的漏洞趋势-衰退兴起与押注方向](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/AI%E8%B5%8B%E8%83%BD/AI%E6%97%B6%E4%BB%A3%E7%9A%84%E6%BC%8F%E6%B4%9E%E8%B6%8B%E5%8A%BF-%E8%A1%B0%E9%80%80%E5%85%B4%E8%B5%B7%E4%B8%8E%E6%8A%BC%E6%B3%A8%E6%96%B9%E5%90%91.md) | 10.6 KB |
+
+*本类共 7 篇，合计 165.5 KB*
+
+### 📂 📝 有用的杂记
+
+> Web 架构与安全、认证与代理 IP、Nginx / OpenAPI 等零散但常用的整理。
+
+
+| 笔记 | 大小 |
+| --- | ---: |
+| [SSH-从原理到渗透实战与日常开发](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%89%E7%94%A8%E7%9A%84%E6%9D%82%E8%AE%B0/SSH-%E4%BB%8E%E5%8E%9F%E7%90%86%E5%88%B0%E6%B8%97%E9%80%8F%E5%AE%9E%E6%88%98%E4%B8%8E%E6%97%A5%E5%B8%B8%E5%BC%80%E5%8F%91.md) | 54.3 KB |
+| [fullstack-01-data-modeling](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%89%E7%94%A8%E7%9A%84%E6%9D%82%E8%AE%B0/fullstack-01-data-modeling.md) | 18.2 KB |
+| [guide-openapi-nginx](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%89%E7%94%A8%E7%9A%84%E6%9D%82%E8%AE%B0/guide-openapi-nginx.md) | 18.6 KB |
+| [learning-notes-web-architecture-and-security](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%89%E7%94%A8%E7%9A%84%E6%9D%82%E8%AE%B0/learning-notes-web-architecture-and-security.md) | 44.6 KB |
+| [notes-attack-chain](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%89%E7%94%A8%E7%9A%84%E6%9D%82%E8%AE%B0/notes-attack-chain.md) | 20.4 KB |
+| [notes-auth-and-proxy-ip](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%89%E7%94%A8%E7%9A%84%E6%9D%82%E8%AE%B0/notes-auth-and-proxy-ip.md) | 16.3 KB |
+| [notes-jwt-signature](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%89%E7%94%A8%E7%9A%84%E6%9D%82%E8%AE%B0/notes-jwt-signature.md) | 11.3 KB |
+| [notes-sql-injection](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%89%E7%94%A8%E7%9A%84%E6%9D%82%E8%AE%B0/notes-sql-injection.md) | 21.9 KB |
+| [notes-symmetric-asymmetric](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%89%E7%94%A8%E7%9A%84%E6%9D%82%E8%AE%B0/notes-symmetric-asymmetric.md) | 14.1 KB |
+
+*本类共 9 篇，合计 219.8 KB*
 
 ---
 
