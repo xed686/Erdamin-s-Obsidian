@@ -7,7 +7,7 @@ tags: [网络安全, 最近发展区]
 > [!info] 🧭 知识导航
 > 上级：[[MOC - 网络安全]] ｜ 首页：[[🏠 知识库首页]]
 > 下一篇：[[02-Cookie三属性]]
-> 🔗 相关：[[02-Cookie三属性]] · [[03-CORS]] · [[02_认证漏洞笔记]] · [[CSRF跨站请求伪造-原理与绕过]] · [[鉴权与身份验证技术全景笔记]] · [[02_身份验证机制笔记-Cookie_Session_Token]] · [[notes-auth-and-proxy-ip]] · [[learning-notes-web-architecture-and-security]] · [[04-密码重置]]
+> 🔗 相关：[[02-Cookie三属性]] · [[03-CORS]] · [[02_认证漏洞笔记]] · [[CSRF跨站请求伪造-原理与绕过]] · [[鉴权与身份验证技术全景笔记]] · [[02_身份验证机制笔记-Cookie_Session_Token]] · [[notes-auth-and-proxy-ip]] · [[learning-notes-web-architecture-and-security]] · [[04-密码重置]] · [[05-CSRF-token]]
 
 ## OAuth 登录为什么总在 redirect_uri 上翻车
 
