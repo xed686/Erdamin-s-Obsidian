@@ -6,8 +6,8 @@ tags: [网络安全, 最近发展区]
 
 > [!info] 🧭 知识导航
 > 上级：[[MOC - 网络安全]] ｜ 首页：[[🏠 知识库首页]]
-> 上一篇：[[04-密码重置]]
-> 🔗 相关：[[04-密码重置]] · [[03-CORS]] · [[02-Cookie三属性]] · [[01-OAuth-redirect_uri与state]] · [[CSRF跨站请求伪造-原理与绕过]] · [[02_身份验证机制笔记-Cookie_Session_Token]] · [[鉴权与身份验证技术全景笔记]] · [[notes-auth-and-proxy-ip]]
+> 上一篇：[[04-密码重置]] ｜ 下一篇：[[06-IDOR越权]]
+> 🔗 相关：[[04-密码重置]] · [[03-CORS]] · [[02-Cookie三属性]] · [[01-OAuth-redirect_uri与state]] · [[CSRF跨站请求伪造-原理与绕过]] · [[02_身份验证机制笔记-Cookie_Session_Token]] · [[鉴权与身份验证技术全景笔记]] · [[notes-auth-and-proxy-ip]] · [[06-IDOR越权]]
 
 ## CSRF token：SameSite 之外，网站自己那道“暗号”怎么防、怎么被绕
 

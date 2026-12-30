@@ -7,7 +7,7 @@ tags: [网络安全, 最近发展区]
 > [!info] 🧭 知识导航
 > 上级：[[MOC - 网络安全]] ｜ 首页：[[🏠 知识库首页]]
 > 上一篇：[[01-OAuth-redirect_uri与state]] ｜ 下一篇：[[03-CORS]]
-> 🔗 相关：[[01-OAuth-redirect_uri与state]] · [[03-CORS]] · [[02_身份验证机制笔记-Cookie_Session_Token]] · [[02_认证漏洞笔记]] · [[CSRF跨站请求伪造-原理与绕过]] · [[00_XSS跨站-原理与三大类型]] · [[鉴权与身份验证技术全景笔记]] · [[notes-auth-and-proxy-ip]] · [[04-密码重置]] · [[05-CSRF-token]]
+> 🔗 相关：[[01-OAuth-redirect_uri与state]] · [[03-CORS]] · [[02_身份验证机制笔记-Cookie_Session_Token]] · [[02_认证漏洞笔记]] · [[CSRF跨站请求伪造-原理与绕过]] · [[00_XSS跨站-原理与三大类型]] · [[鉴权与身份验证技术全景笔记]] · [[notes-auth-and-proxy-ip]] · [[04-密码重置]] · [[05-CSRF-token]] · [[06-IDOR越权]]
 
 ## Cookie 三个属性：HttpOnly、Secure、SameSite 各管什么
 
