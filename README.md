@@ -1,14 +1,14 @@
 # 🛡️ 网安学习笔记库
 
-![笔记数](https://img.shields.io/badge/notes-136-blue?style=flat-square)
+![笔记数](https://img.shields.io/badge/notes-137-blue?style=flat-square)
 ![分类](https://img.shields.io/badge/categories-26-orange?style=flat-square)
-![体积](https://img.shields.io/badge/size-2165.4%20KB-brightgreen?style=flat-square)
+![体积](https://img.shields.io/badge/size-2180.5%20KB-brightgreen?style=flat-square)
 ![状态](https://img.shields.io/badge/持续学习更新中-success?style=flat-square&logo=github&logoColor=white)
 
 > 🔄 **持续学习更新中** —— 这个笔记库会随学习进度不断补新文件，分类也会跟着长。
 > 建议 Watch 一下仓库，有新笔记第一时间知道；发现错误也欢迎提 Issue。
 
-一份从零开始、以**渗透测试与漏洞挖掘**为目标的自学笔记库。136 篇 Markdown（约 2.1 MB），
+一份从零开始、以**渗透测试与漏洞挖掘**为目标的自学笔记库。137 篇 Markdown（约 2.1 MB），
 按「Linux 基础 → 前后端开发 → Web 攻防 → 代码审计 → 信息收集」的顺序串成一条完整学习路线，
 并延伸出认证与跨域进阶、反序列化/AI 赋能等专题。
 
@@ -71,7 +71,7 @@ git clone https://github.com/xed686/Erdamin-s-Obsidian.git
 | 第 5 步 | PortSwigger 漏洞学习 | 10 篇 | 把主流 Web 漏洞类型系统过一遍 |
 | 第 6 步 | JS / JavaEE 开发 | 14 篇 | 回过头补开发底子，从“会用工具”到“能读代码” |
 | 第 7 步 | 信息收集 | 21 篇 | 从单点漏洞走向完整的项目思路 |
-| 第 8 步 | 最近发展区 | 5 篇 | OAuth / Cookie / CORS / 密码重置 / CSRF token，把认证这条线吃透 |
+| 第 8 步 | 最近发展区 | 6 篇 | OAuth / Cookie / CORS / 密码重置 / CSRF token，把认证这条线吃透 |
 | 第 9 步 | 反序列化专题 | 8 篇 | PHP 魔术方法 → 原生类 → 字符逃逸 → Phar → 跨语言对比 |
 | 随时查 | 渗透测试英语词汇速记表 | 1 篇 | 看不懂英文文档和工具输出时翻它 |
 
@@ -93,7 +93,7 @@ git clone https://github.com/xed686/Erdamin-s-Obsidian.git
 | [notes-auth-and-proxy-ip](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/notes-auth-and-proxy-ip.md) | 16.1 KB |
 | [渗透测试英语词汇速记表](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95%E8%8B%B1%E8%AF%AD%E8%AF%8D%E6%B1%87%E9%80%9F%E8%AE%B0%E8%A1%A8.md) | 26.1 KB |
 
-*本类共 4 篇，合计 66.5 KB*
+*本类共 4 篇，合计 66.6 KB*
 
 ### 📂 🐧 Linux 基础
 
@@ -209,7 +209,7 @@ git clone https://github.com/xed686/Erdamin-s-Obsidian.git
 | [portswigger 漏洞学习目录](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/portswigger%20%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/portswigger%20%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0%E7%9B%AE%E5%BD%95.md) | 0.7 KB |
 | [渗透测试中状态码的速查表](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/portswigger%20%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95%E4%B8%AD%E7%8A%B6%E6%80%81%E7%A0%81%E7%9A%84%E9%80%9F%E6%9F%A5%E8%A1%A8.md) | 5.5 KB |
 
-*本类共 10 篇，合计 136.3 KB*
+*本类共 10 篇，合计 136.4 KB*
 
 ### 📂 WEB 攻防 / 小迪网课总纲
 
@@ -218,9 +218,9 @@ git clone https://github.com/xed686/Erdamin-s-Obsidian.git
 
 | 笔记 | 大小 |
 | --- | ---: |
-| [MOC - 小迪网课漏洞学习](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/MOC%20-%20%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0.md) | 5.5 KB |
+| [MOC - 小迪网课漏洞学习](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/WEB%E6%94%BB%E9%98%B2/%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0/MOC%20-%20%E5%B0%8F%E8%BF%AA%E7%BD%91%E8%AF%BE%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0.md) | 5.6 KB |
 
-*本类共 1 篇，合计 5.5 KB*
+*本类共 1 篇，合计 5.6 KB*
 
 ### 📂 WEB 攻防 / SQL 注入实战
 
@@ -434,12 +434,13 @@ git clone https://github.com/xed686/Erdamin-s-Obsidian.git
 | 笔记 | 大小 |
 | --- | ---: |
 | [01-OAuth-redirect_uri与state](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%80%E8%BF%91%E5%8F%91%E5%B1%95%E5%8C%BA/01-OAuth-redirect_uri%E4%B8%8Estate.md) | 15.6 KB |
-| [02-Cookie三属性](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%80%E8%BF%91%E5%8F%91%E5%B1%95%E5%8C%BA/02-Cookie%E4%B8%89%E5%B1%9E%E6%80%A7.md) | 12.1 KB |
+| [02-Cookie三属性](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%80%E8%BF%91%E5%8F%91%E5%B1%95%E5%8C%BA/02-Cookie%E4%B8%89%E5%B1%9E%E6%80%A7.md) | 12.2 KB |
 | [03-CORS](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%80%E8%BF%91%E5%8F%91%E5%B1%95%E5%8C%BA/03-CORS.md) | 14.1 KB |
 | [04-密码重置](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%80%E8%BF%91%E5%8F%91%E5%B1%95%E5%8C%BA/04-%E5%AF%86%E7%A0%81%E9%87%8D%E7%BD%AE.md) | 13.5 KB |
-| [05-CSRF-token](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%80%E8%BF%91%E5%8F%91%E5%B1%95%E5%8C%BA/05-CSRF-token.md) | 14.7 KB |
+| [05-CSRF-token](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%80%E8%BF%91%E5%8F%91%E5%B1%95%E5%8C%BA/05-CSRF-token.md) | 14.8 KB |
+| [06-IDOR越权](%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/%E6%9C%80%E8%BF%91%E5%8F%91%E5%B1%95%E5%8C%BA/06-IDOR%E8%B6%8A%E6%9D%83.md) | 14.7 KB |
 
-*本类共 5 篇，合计 70.1 KB*
+*本类共 6 篇，合计 84.9 KB*
 
 ### 📂 🤖 AI 赋能
 
